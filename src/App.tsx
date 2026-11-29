@@ -14,6 +14,8 @@ import { WavePay } from "./pages/WavePay";
 import { Sitesmith } from "./pages/Sitesmith";
 import { Konekted } from "./pages/Konekted";
 import { AgentSkills } from "./pages/AgentSkills";
+import { Privacy } from "./pages/Privacy";
+import { Terms } from "./pages/Terms";
 import "./styles.css";
 
 export function App() {
@@ -37,6 +39,8 @@ export function App() {
           <Route path="sitesmith" element={<Sitesmith />} />
           <Route path="konekted" element={<Konekted />} />
           <Route path="skills" element={<AgentSkills />} />
+          <Route path="privacy" element={<Privacy />} />
+          <Route path="terms" element={<Terms />} />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Route>
       </Routes>

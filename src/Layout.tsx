@@ -361,6 +361,14 @@ export function Layout() {
               <Heart size={16} strokeWidth={2.1} />
               Donate via PayPal
             </a>
+            <Link to="/privacy">
+              <FileText size={16} strokeWidth={2.1} />
+              Privacy Policy
+            </Link>
+            <Link to="/terms">
+              <FileText size={16} strokeWidth={2.1} />
+              Terms of Service
+            </Link>
           </div>
         </div>
       </footer>

@@ -14,4 +14,6 @@
   <url><loc>https://t3ratech.co.zw/nfts/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://t3ratech.co.zw/gumroad/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://t3ratech.co.zw/whatsapp-groups/</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://t3ratech.co.zw/privacy/</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://t3ratech.co.zw/terms/</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
 </urlset>

@@ -612,6 +612,8 @@ export const navItems: NavItem[] = [
   { path: "/nfts", label: "NFTs" },
   { path: "/gumroad", label: "Gumroad" },
   { path: "/whatsapp-groups", label: "WhatsApp Groups" },
+  { path: "/privacy", label: "Privacy" },
+  { path: "/terms", label: "Terms" },
 ];
 
 export type PageLink = {
