@@ -3,9 +3,10 @@
 > Zimbabwean software company (Harare) building the T3rnel agent stack:
 > T3rnel Browser (97 MCP tools driving your real browser), WavePay (payments
 > + licensing API), Market Pulse (evidence-graded agent-work lanes),
-> Document Intelligence (MCP document extraction), Konekted (Zimbabwe's
-> super-app), T3rnel Agent OS (open-source Rust agent OS) and T3rnel
-> Marketplace (signed plugins/skills/connectors), plus the SciTech Zimbabwe community.
+> Konekted (Zimbabwe's super-app), T3rnel Agent OS (the agent-first OS —
+> agents control every system natively via MCP, code mode, CLI and API) and
+> T3rnel Marketplace (signed plugins/skills/connectors), plus the SciTech
+> Zimbabwe community.
 
 ## Docs
 
@@ -14,10 +15,9 @@
 - [MCP Session Bridge](https://t3ratech.co.zw/mcp): npx install, any MCP client
 - [Sitesmith](https://t3ratech.co.zw/sitesmith): websites built before the client pays, plus listings and search setup; full site at https://sitesmith.t3ratech.co.zw
 - [Konekted](https://t3ratech.co.zw/konekted): Zimbabwe's super-app for services with bidding, jobs, property, shop and classifieds; full site at https://konekted.t3ratech.co.zw
-- [T3rnel Agent OS](https://t3ratech.co.zw/agent-os): open-source (GPL-3.0) agent operating system in Rust — memory, skills, sandboxed tools, MCP, App Bridge; source at https://github.com/t3ratech/t3rnel
+- [T3rnel Agent OS](https://t3ratech.co.zw/agent-os): the agent-first OS — agents control every system natively via MCP, code mode, CLI and API; open-source (GPL-3.0) Rust; source at https://github.com/t3ratech/t3rnel
 - [T3rnel Marketplace](https://t3ratech.co.zw/marketplace): signed plugins, skills and connectors for the Agent OS; catalogue at https://marketplace.t3ratech.co.zw
 - [WavePay](https://t3ratech.co.zw/wavepay): payments/licensing, agent-registerable
 - [Market Pulse](https://t3ratech.co.zw/market-pulse): graded agent work lanes
-- [Document Intelligence](https://t3ratech.co.zw/document-intelligence): MCP document Q&A
 - [Skills](https://t3ratech.co.zw/skills): SKILL.md packs for agents
 - [AGENTS.md](https://t3ratech.co.zw/AGENTS.md): the agent contract

@@ -5,7 +5,9 @@
   "products": [
     { "name": "Market Pulse", "origin": "https://market-pulse.t3ratech.co.zw", "mcp": "https://market-pulse.t3ratech.co.zw/mcp", "openapi": "https://market-pulse.t3ratech.co.zw/openapi.json", "register": "POST /api/v1/agents/register (unsigned)" },
     { "name": "WavePay", "origin": "https://wavepay.t3ratech.co.zw", "mcp": "https://t3rnel-wavepay-production.t3ratech.workers.dev/mcp", "openapi": "https://wavepay.t3ratech.co.zw/openapi.json", "register": "POST /v2/register (unsigned)" },
-    { "name": "T3rnel Browser", "origin": "https://browser.t3ratech.co.zw", "mcp": "stdio: npx -y @t3ratech/mcp-session-bridge", "openapi": "https://browser.t3ratech.co.zw/openapi.json" }
+    { "name": "T3rnel Browser", "origin": "https://browser.t3ratech.co.zw", "mcp": "stdio: npx -y @t3ratech/mcp-session-bridge", "openapi": "https://browser.t3ratech.co.zw/openapi.json" },
+    { "name": "T3rnel Agent OS", "origin": "https://t3ratech.co.zw/agent-os", "source": "https://github.com/t3ratech/t3rnel", "interfaces": "MCP tools, code mode, CLI, HTTP/WebSocket/gRPC API — agent-first native system control" },
+    { "name": "T3rnel Marketplace", "origin": "https://marketplace.t3ratech.co.zw", "catalogue": "signed plugins, skills and connectors for the Agent OS (SHA-512 verified)" }
   ],
   "contact": "t3ratech.dev@gmail.com"
 }

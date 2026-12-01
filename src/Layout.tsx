@@ -39,7 +39,6 @@ const desktopQuery = "(min-width: 1080px)";
 const productIcons: Record<string, LucideIcon> = {
   "/extensions": Monitor,
   "/mcp": Bot,
-  "/document-intelligence": FileText,
   "/market-pulse": TrendingUp,
   "/wavepay": Waves,
   "/sitesmith": Globe2,

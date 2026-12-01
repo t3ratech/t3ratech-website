@@ -16,19 +16,32 @@ export function AgentOs() {
           <p className="section-label">Open-source infrastructure</p>
           <h2 id="agent-os-title">T3rnel Agent OS</h2>
           <p className="technology-lead">
-            An open-source agent operating system written in Rust — agents with memory, skills,
-            sandboxed tools and permission-controlled desktop access.
+            The agent-first operating system: an environment where agents control every system
+            natively — through MCP, code mode, the CLI and the API.
           </p>
           <p className="chrome-description">
-            T3rnel is the runtime every other T3raTech product is built on: a self-hosted daemon
-            that runs LLM-driven agents with persistent memory, a skill system, MCP integrations,
-            chat-channel adapters and an HTTP/WebSocket/gRPC API with a web dashboard. Agents act
-            through a capability-scoped App Bridge, so every desktop action passes an explicit
-            permission engine and an audit chain — nothing runs on ambient trust.
+            T3rnel Agent OS exists for one reason: to be the OS agents actually run on. Instead of
+            agents driving a human desktop through screenshots and brittle selectors, T3rnel gives
+            them native control of the machine — filesystem, processes, windows, browsers and
+            services — exposed through four first-class surfaces: MCP tools for tool-calling
+            clients, code mode for sandboxed programmatic execution, a CLI for scripts and
+            operators, and an HTTP/WebSocket/gRPC API for everything else. The runtime is a
+            self-hosted Rust daemon with persistent memory, a skill system, chat-channel adapters
+            and a web dashboard; agents act through a capability-scoped App Bridge, so every
+            sensitive action passes an explicit permission engine and an audit chain — nothing
+            runs on ambient trust.
           </p>
         </div>
 
         <div className="chrome-card mcp-card">
+          <h3>Four ways in — MCP, code mode, CLI, API</h3>
+          <ul className="chrome-feature-list">
+            <li><Check size={18} strokeWidth={2.2} /> MCP: native tool surface for MCP clients — agents call system capabilities as tools.</li>
+            <li><Check size={18} strokeWidth={2.2} /> Code mode: sandboxed programmatic execution for agents that think in code.</li>
+            <li><Check size={18} strokeWidth={2.2} /> CLI: scriptable control for operators, CI and agent shells.</li>
+            <li><Check size={18} strokeWidth={2.2} /> API: HTTP, WebSocket and gRPC endpoints plus client SDKs for custom integrations.</li>
+          </ul>
+
           <h3>What an agent gets</h3>
           <ul className="chrome-feature-list">
             <li><Check size={18} strokeWidth={2.2} /> Persistent memory with briefs, recall and vault export — agents remember across sessions.</li>

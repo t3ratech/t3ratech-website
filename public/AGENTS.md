@@ -14,7 +14,7 @@ T3raTech Solutions (Pvt) Ltd ships:
 | WavePay | `https://wavepay.t3ratech.co.zw` | MCP (`POST /mcp` on the worker), REST + OpenAPI, unsigned `POST /v2/register` |
 | T3rnel Browser | `https://browser.t3ratech.co.zw` | Local session bridge — `npx @t3ratech/mcp-session-bridge`, 97 tools, pairing-gated |
 | Konekted | `https://konekted.t3ratech.co.zw` | Zimbabwe super-app — services bidding, jobs, property, vehicles, shop, events, classifieds |
-| T3rnel Agent OS | `https://t3ratech.co.zw/agent-os` (source: `https://github.com/t3ratech/t3rnel`) | Open-source (GPL-3.0) Rust agent OS — LLM agents, memory, skills, sandboxed tools, MCP |
+| T3rnel Agent OS | `https://t3ratech.co.zw/agent-os` (source: `https://github.com/t3ratech/t3rnel`) | Agent-first OS — agents control every system natively via MCP tools, code mode, CLI and HTTP/WebSocket/gRPC API; open-source (GPL-3.0) Rust |
 | T3rnel Marketplace | `https://marketplace.t3ratech.co.zw` | Signed plugin/skill/connector catalogue for the Agent OS — SHA-512 verified bundles |
 
 This site itself is marketing + docs — read freely, nothing here is a

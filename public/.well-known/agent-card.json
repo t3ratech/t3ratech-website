@@ -1,6 +1,6 @@
 {
   "name": "T3raTech Solutions",
-  "description": "Zimbabwean software company building the T3rnel agent stack — T3rnel Browser (97 MCP tools), WavePay (payments/licensing), Market Pulse (agent-economy data), Document Intelligence, T3rnel Agent OS, T3rnel Marketplace. This origin is the company hub; the products carry the agent surfaces.",
+  "description": "Zimbabwean software company building the T3rnel agent stack — T3rnel Browser (97 MCP tools), WavePay (payments/licensing), Market Pulse (agent-economy data), T3rnel Agent OS (agent-first OS — native system control via MCP, code mode, CLI, API), T3rnel Marketplace. This origin is the company hub; the products carry the agent surfaces.",
   "version": "1.0.0",
   "homepage": "https://t3ratech.co.zw/",
   "documentation": "https://t3ratech.co.zw/AGENTS.md",

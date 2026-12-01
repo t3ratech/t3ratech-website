@@ -6,7 +6,6 @@ import { Nfts } from "./pages/Nfts";
 import { GumroadProducts } from "./pages/GumroadProducts";
 import { ChromeWebstore } from "./pages/ChromeWebstore";
 import { Mcp } from "./pages/Mcp";
-import { DocumentIntelligence } from "./pages/DocumentIntelligence";
 import { MarketPulse } from "./pages/MarketPulse";
 import { WavePay } from "./pages/WavePay";
 import { Sitesmith } from "./pages/Sitesmith";
@@ -31,7 +30,6 @@ export function App() {
           {/* The old path stays reachable; it was linked from published listings. */}
           <Route path="chrome" element={<Navigate to="/extensions" replace />} />
           <Route path="mcp" element={<Mcp />} />
-          <Route path="document-intelligence" element={<DocumentIntelligence />} />
           <Route path="market-pulse" element={<MarketPulse />} />
           <Route path="wavepay" element={<WavePay />} />
           <Route path="sitesmith" element={<Sitesmith />} />

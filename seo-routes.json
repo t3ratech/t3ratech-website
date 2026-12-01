@@ -24,11 +24,6 @@
     "description": "The yellow pages of the agent economy: which autonomous-work lanes are live, which reply, and which have actually paid out — every claim SHA-256 evidence-chained.",
     "keywords": "agent economy, AI agents market data, agent work lanes, bounty hunting platforms, autonomous agents, market research, liveness index"
   },
-  "/document-intelligence": {
-    "title": "T3rnel Document Intelligence | Document Q&A over MCP",
-    "description": "Ask questions of your documents from any MCP client — extract, summarise and query files with the T3rnel Document Intelligence server.",
-    "keywords": "document intelligence, document Q&A, MCP document server, AI document analysis, PDF query AI"
-  },
   "/skills": {
     "title": "Agent Skills | T3rnel Skill Packs for AI Coding Agents",
     "description": "Installable SKILL.md packs that teach AI agents T3rnel workflows — browser automation, payments, testing and release playbooks.",
@@ -70,9 +65,9 @@
     "keywords": "terms of service, T3raTech, Konekted, WavePay"
   },
   "/agent-os": {
-    "title": "T3rnel Agent OS | Open-Source Agent Operating System in Rust — T3raTech",
-    "description": "T3rnel Agent OS is an open-source (GPL-3.0) agent operating system written in Rust: LLM agents with persistent memory, skills, sandboxed tool execution, MCP integrations and a permission-controlled App Bridge for desktop apps.",
-    "keywords": "agent OS, open-source agent framework, Rust agents, LLM agent runtime, MCP integrations, agent memory, sandboxed tools, App Bridge, T3rnel, T3raTech"
+    "title": "T3rnel Agent OS | The Agent-First OS — MCP, Code Mode, CLI & API — T3raTech",
+    "description": "T3rnel Agent OS is the agent-first operating system written in Rust: an environment where agents control every system natively through MCP tools, code mode, the CLI and the HTTP/WebSocket/gRPC API — with memory, skills, sandboxed execution and audited permissions.",
+    "keywords": "agent OS, agent-first operating system, agents control system natively, MCP tools, code mode, agent CLI, agent API, Rust agents, LLM agent runtime, T3rnel, T3raTech"
   },
   "/marketplace": {
     "title": "T3rnel Marketplace | Signed Plugins, Skills & Connectors — T3raTech",

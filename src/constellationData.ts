@@ -13,7 +13,6 @@
 import {
   chromeProduct,
   mcpProduct,
-  t3rnelDocumentIntelligenceProduct,
   wavepayProduct,
   t3rnelMarketPulseProduct,
   scitechCommunityUrl,
@@ -60,7 +59,6 @@ export const NODE_COLORS = {
   keyword: "#19a866",
   t3rnelBrowser: "#1d6f9f",
   mcpBridge: "#cfd6cf",
-  documentIntelligence: "#d49a18",
   whatsapp: "#19a866",
   gumroad: "#cf2630",
   nfts: "#9d4edd",
@@ -117,31 +115,9 @@ const primaryNodes: ConstellationNode[] = [
       links: mcpProduct.listings.filter((l) => l.label !== "npm"),
     },
     connections: [
-      "t3rnel-browser", "document-intelligence",
+      "t3rnel-browser",
       "mcp-tools", "a2a-protocol", "agent-skills",
       "stdio-relay", "human-approval", "secure-apis",
-    ],
-  },
-  {
-    id: "document-intelligence",
-    label: "Document Intelligence",
-    x: 78,
-    y: 28,
-    kind: "product",
-    color: NODE_COLORS.documentIntelligence,
-    hasPopup: true,
-    popup: {
-      title: t3rnelDocumentIntelligenceProduct.name,
-      tagline: t3rnelDocumentIntelligenceProduct.tagline,
-      description: t3rnelDocumentIntelligenceProduct.description,
-      link: t3rnelDocumentIntelligenceProduct.url
-        ? { label: "Open the dashboard", url: t3rnelDocumentIntelligenceProduct.url }
-        : undefined,
-    },
-    connections: [
-      "r2-storage", "d1-quota", "sqlite", "audit-chains",
-      "evidence-backed", "mcp-bridge", "cloud-native",
-      "serverless", "ai-provider-routing",
     ],
   },
   {
@@ -295,21 +271,24 @@ const primaryNodes: ConstellationNode[] = [
     id: "agent-os",
     label: "Agent OS",
     x: 50,
-    y: 68,
+    y: 56,
     kind: "product",
     color: NODE_COLORS.agentOs,
     hasPopup: true,
     popup: {
       title: "T3rnel Agent OS",
-      tagline: "Open-source agent operating system written in Rust.",
+      tagline: "The agent-first OS — agents control every system natively.",
       description:
-        "LLM-driven agents with persistent memory, skills, sandboxed tool execution, MCP integrations and a permission-controlled App Bridge for desktop apps — self-hosted, audited, GPL-3.0.",
+        "An agent-first operating environment written in Rust. Agents don't just use applications — they run the machine: every system surface is controllable natively through MCP tools, code mode, the CLI and the API, inside a runtime with persistent memory, skills, sandboxed tool execution, permission gates and a tamper-evident audit chain. Self-hosted, open-source (GPL-3.0).",
       link: { label: "Product page", url: "/agent-os" },
       links: [
         { label: "Source", url: "https://github.com/t3ratech/t3rnel/tree/main/products/os/t3rnel-agent-os" },
       ],
     },
-    connections: ["open-source", "mcp-tools", "agent-skills", "a2a-protocol", "human-approval", "secure-apis"],
+    connections: [
+      "code-mode", "cli-access", "native-api", "system-control",
+      "open-source", "agent-skills", "human-approval", "secure-apis",
+    ],
   },
   {
     id: "marketplace",
@@ -362,15 +341,8 @@ const positionedKeywords: ConstellationNode[] = [
   { id: "human-approval", label: "Human approval gates", x: 55, y: 42, kind: "keyword", hasPopup: false, connections: [] },
   { id: "secure-apis", label: "Secure APIs", x: 46, y: 30, kind: "keyword", hasPopup: false, connections: [] },
 
-  // Document Intelligence cluster (right area)
-  { id: "r2-storage", label: "R2 storage", x: 88, y: 18, kind: "keyword", hasPopup: false, connections: [] },
-  { id: "d1-quota", label: "D1 quota tracking", x: 92, y: 36, kind: "keyword", hasPopup: false, connections: [] },
-  { id: "sqlite", label: "SQLite", x: 85, y: 42, kind: "keyword", hasPopup: false, connections: [] },
-  { id: "audit-chains", label: "Audit chains", x: 72, y: 42, kind: "keyword", hasPopup: false, connections: [] },
+  // Shared infrastructure keywords (right area)
   { id: "evidence-backed", label: "Evidence-backed", x: 90, y: 48, kind: "keyword", hasPopup: false, connections: [] },
-  { id: "cloud-native", label: "Cloud-native APIs", x: 82, y: 36, kind: "keyword", hasPopup: false, connections: [] },
-  { id: "serverless", label: "Serverless systems", x: 76, y: 48, kind: "keyword", hasPopup: false, connections: [] },
-  { id: "ai-provider-routing", label: "AI provider routing", x: 86, y: 30, kind: "keyword", hasPopup: false, connections: [] },
 
   // WhatsApp cluster (bottom-left)
   { id: "scitech-zw", label: "SciTech Zimbabwe", x: 5, y: 58, kind: "keyword", hasPopup: false, connections: [] },
@@ -419,8 +391,14 @@ const positionedKeywords: ConstellationNode[] = [
   { id: "digital-collectibles", label: "Digital collectibles", x: 72, y: 78, kind: "keyword", hasPopup: false, connections: [] },
   { id: "agent-generated", label: "Agent-generated", x: 85, y: 82, kind: "keyword", hasPopup: false, connections: [] },
 
-  // Agent OS / Marketplace cluster (centre-bottom)
-  { id: "open-source", label: "Open source", x: 60, y: 64, kind: "keyword", hasPopup: false, connections: [] },
+  // Agent OS cluster (centre) — dedicated tentacles for native system control
+  { id: "code-mode", label: "Code mode", x: 40, y: 62, kind: "keyword", hasPopup: false, connections: [] },
+  { id: "cli-access", label: "CLI access", x: 62, y: 64, kind: "keyword", hasPopup: false, connections: [] },
+  { id: "native-api", label: "Native API", x: 36, y: 50, kind: "keyword", hasPopup: false, connections: [] },
+  { id: "system-control", label: "System-level control", x: 48, y: 44, kind: "keyword", hasPopup: false, connections: [] },
+  { id: "open-source", label: "Open source", x: 68, y: 74, kind: "keyword", hasPopup: false, connections: [] },
+
+  // Marketplace cluster (bottom-right)
   { id: "signed-bundles", label: "Signed bundles", x: 88, y: 66, kind: "keyword", hasPopup: false, connections: [] },
 ];
 
