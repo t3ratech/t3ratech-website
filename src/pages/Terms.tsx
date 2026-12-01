@@ -21,7 +21,7 @@ export function Terms() {
           <p className="chrome-description">
             These terms govern your use of this website and the T3rnel family of products operated by
             T3raTech Solutions (Private) Limited, a company registered in Zimbabwe (together with its
-            products — Konekted, WavePay, Market Pulse, T3rnel Intelligence and related services — the
+            products — Konekted, WavePay, Market Pulse, T3rnel Agent OS and related services — the
             &quot;Services&quot;). By using the Services you agree to these terms. If you do not agree, do not
             use the Services.
           </p>

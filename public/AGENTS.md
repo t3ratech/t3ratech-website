@@ -13,7 +13,9 @@ T3raTech Solutions (Pvt) Ltd ships:
 | Market Pulse | `https://market-pulse.t3ratech.co.zw` | MCP (`POST /mcp`), REST + OpenAPI, unsigned agent registration, markdown negotiation — the deepest surface |
 | WavePay | `https://wavepay.t3ratech.co.zw` | MCP (`POST /mcp` on the worker), REST + OpenAPI, unsigned `POST /v2/register` |
 | T3rnel Browser | `https://browser.t3ratech.co.zw` | Local session bridge — `npx @t3ratech/mcp-session-bridge`, 97 tools, pairing-gated |
-| Business Intelligence | `https://bi.t3ratech.co.zw` | Tenant-bound REST behind Google OAuth — no anonymous tier |
+| Konekted | `https://konekted.t3ratech.co.zw` | Zimbabwe super-app — services bidding, jobs, property, vehicles, shop, events, classifieds |
+| T3rnel Agent OS | `https://t3ratech.co.zw/agent-os` (source: `https://github.com/t3ratech/t3rnel`) | Open-source (GPL-3.0) Rust agent OS — LLM agents, memory, skills, sandboxed tools, MCP |
+| T3rnel Marketplace | `https://marketplace.t3ratech.co.zw` | Signed plugin/skill/connector catalogue for the Agent OS — SHA-512 verified bundles |
 
 This site itself is marketing + docs — read freely, nothing here is a
 machine endpoint.

@@ -21,7 +21,7 @@ export function Privacy() {
           <p className="chrome-description">
             T3raTech Solutions (Private) Limited (&quot;T3raTech&quot;, &quot;we&quot;, &quot;us&quot;) operates this
             website and the T3rnel family of products, including Konekted, WavePay, Market Pulse,
-            T3rnel Intelligence and related services (together, the &quot;Services&quot;). This policy explains
+            T3rnel Agent OS and related services (together, the &quot;Services&quot;). This policy explains
             what personal information we collect, why we collect it, and the choices you have.
           </p>
 

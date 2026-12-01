@@ -15,8 +15,6 @@ import {
   mcpProduct,
   t3rnelDocumentIntelligenceProduct,
   wavepayProduct,
-  t3rnelIntelligenceProduct,
-  t3rnelBusinessIntelligenceProduct,
   t3rnelMarketPulseProduct,
   scitechCommunityUrl,
   gumroadProducts,
@@ -67,11 +65,11 @@ export const NODE_COLORS = {
   gumroad: "#cf2630",
   nfts: "#9d4edd",
   wavepay: "#2dd4bf",
-  t3rnelIntelligence: "#818cf8",
-  businessIntelligence: "#4da3ff",
   marketPulse: "#f5a623",
   sitesmith: "#ec6aa6",
   konekted: "#7bd88f",
+  agentOs: "#f97316",
+  marketplace: "#38bdf8",
 } as const;
 
 /* ── primary nodes ─────────────────────────────────────────────────────── */
@@ -233,45 +231,6 @@ const primaryNodes: ConstellationNode[] = [
     ],
   },
   {
-    id: "t3rnel-intelligence",
-    label: "T3rnel Intelligence",
-    x: 36,
-    y: 62,
-    kind: "product",
-    color: NODE_COLORS.t3rnelIntelligence,
-    hasPopup: true,
-    popup: {
-      title: t3rnelIntelligenceProduct.name,
-      tagline: t3rnelIntelligenceProduct.tagline,
-      description: t3rnelIntelligenceProduct.description,
-      link: { label: "Product page", url: "/t3rnel-intelligence" },
-    },
-    connections: [
-      "lead-research", "evidence-backed", "agent-skills",
-      "prospect-scoring", "icp-matching",
-    ],
-  },
-  {
-    id: "business-intelligence",
-    label: "Business Intelligence",
-    x: 64,
-    y: 64,
-    kind: "product",
-    color: NODE_COLORS.businessIntelligence,
-    hasPopup: true,
-    popup: {
-      title: t3rnelBusinessIntelligenceProduct.name,
-      tagline: t3rnelBusinessIntelligenceProduct.tagline,
-      description: t3rnelBusinessIntelligenceProduct.description,
-      link: { label: "Product page", url: "/business-intelligence" },
-      links: t3rnelBusinessIntelligenceProduct.listings,
-    },
-    connections: [
-      "sqlite", "audit-chains", "invoicing",
-      "expense-tracking", "fiscal-receipts",
-    ],
-  },
-  {
     id: "market-pulse",
     label: "Market Pulse",
     x: 90,
@@ -331,6 +290,46 @@ const primaryNodes: ConstellationNode[] = [
       links: [{ label: "Public site", url: "https://konekted.t3ratech.co.zw" }],
     },
     connections: ["service-bidding", "zimbabwe-marketplace", "whatsapp-ordering", "local-listings", "wavepay"],
+  },
+  {
+    id: "agent-os",
+    label: "Agent OS",
+    x: 50,
+    y: 68,
+    kind: "product",
+    color: NODE_COLORS.agentOs,
+    hasPopup: true,
+    popup: {
+      title: "T3rnel Agent OS",
+      tagline: "Open-source agent operating system written in Rust.",
+      description:
+        "LLM-driven agents with persistent memory, skills, sandboxed tool execution, MCP integrations and a permission-controlled App Bridge for desktop apps — self-hosted, audited, GPL-3.0.",
+      link: { label: "Product page", url: "/agent-os" },
+      links: [
+        { label: "Source", url: "https://github.com/t3ratech/t3rnel/tree/main/products/os/t3rnel-agent-os" },
+      ],
+    },
+    connections: ["open-source", "mcp-tools", "agent-skills", "a2a-protocol", "human-approval", "secure-apis"],
+  },
+  {
+    id: "marketplace",
+    label: "Marketplace",
+    x: 80,
+    y: 68,
+    kind: "product",
+    color: NODE_COLORS.marketplace,
+    hasPopup: true,
+    popup: {
+      title: "T3rnel Marketplace",
+      tagline: "Signed plugins, skills and connectors for the Agent OS.",
+      description:
+        "The distribution catalogue for the Agent OS: first-party bundles that extend what an agent can do, each SHA-512 signed so an install can prove it is authentic.",
+      link: { label: "Product page", url: "/marketplace" },
+      links: [
+        { label: "Open catalogue", url: "https://marketplace.t3ratech.co.zw" },
+      ],
+    },
+    connections: ["agent-os", "signed-bundles", "agent-skills", "verified-directory", "templates"],
   },
 ];
 
@@ -399,15 +398,6 @@ const positionedKeywords: ConstellationNode[] = [
   { id: "paypal-rails", label: "PayPal rails", x: 78, y: 58, kind: "keyword", hasPopup: false, connections: [] },
   { id: "webhooks", label: "Signed webhooks", x: 58, y: 58, kind: "keyword", hasPopup: false, connections: [] },
 
-  // T3rnel Intelligence cluster (center-left, below the browser cluster)
-  { id: "prospect-scoring", label: "Prospect scoring", x: 30, y: 66, kind: "keyword", hasPopup: false, connections: [] },
-  { id: "icp-matching", label: "ICP matching", x: 42, y: 70, kind: "keyword", hasPopup: false, connections: [] },
-
-  // Business Intelligence cluster (bottom-center-right)
-  { id: "invoicing", label: "Invoicing", x: 58, y: 72, kind: "keyword", hasPopup: false, connections: [] },
-  { id: "expense-tracking", label: "Expense tracking", x: 70, y: 60, kind: "keyword", hasPopup: false, connections: [] },
-  { id: "fiscal-receipts", label: "Fiscal receipts", x: 66, y: 76, kind: "keyword", hasPopup: false, connections: [] },
-
   // Sitesmith cluster (centre, between the browser and intelligence clusters)
   { id: "preview-sites", label: "Preview-first sites", x: 29, y: 54, kind: "keyword", hasPopup: false, connections: [] },
   { id: "local-seo", label: "Local SEO", x: 45, y: 54, kind: "keyword", hasPopup: false, connections: [] },
@@ -428,6 +418,10 @@ const positionedKeywords: ConstellationNode[] = [
   { id: "base-chain", label: "Base network", x: 92, y: 74, kind: "keyword", hasPopup: false, connections: [] },
   { id: "digital-collectibles", label: "Digital collectibles", x: 72, y: 78, kind: "keyword", hasPopup: false, connections: [] },
   { id: "agent-generated", label: "Agent-generated", x: 85, y: 82, kind: "keyword", hasPopup: false, connections: [] },
+
+  // Agent OS / Marketplace cluster (centre-bottom)
+  { id: "open-source", label: "Open source", x: 60, y: 64, kind: "keyword", hasPopup: false, connections: [] },
+  { id: "signed-bundles", label: "Signed bundles", x: 88, y: 66, kind: "keyword", hasPopup: false, connections: [] },
 ];
 
 /* ── remaining tech keywords scattered across the field ────────────────── */

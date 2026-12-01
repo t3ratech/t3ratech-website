@@ -7,7 +7,6 @@ import {
   Facebook,
   FileText,
   type LucideIcon,
-  Target,
   Github,
   Globe2,
   Store,
@@ -16,7 +15,6 @@ import {
   Menu,
   MessageSquareText,
   Palette,
-  Receipt,
   ShoppingBag,
   Sun,
   Moon,
@@ -24,6 +22,8 @@ import {
   TrendingUp,
   Twitter,
   Waves,
+  Boxes,
+  Cpu,
   X,
 } from "lucide-react";
 import {
@@ -39,13 +39,13 @@ const desktopQuery = "(min-width: 1080px)";
 const productIcons: Record<string, LucideIcon> = {
   "/extensions": Monitor,
   "/mcp": Bot,
-  "/t3rnel-intelligence": Target,
   "/document-intelligence": FileText,
-  "/business-intelligence": Receipt,
   "/market-pulse": TrendingUp,
   "/wavepay": Waves,
   "/sitesmith": Globe2,
   "/konekted": Store,
+  "/agent-os": Cpu,
+  "/marketplace": Boxes,
 };
 
 type NavGroup =

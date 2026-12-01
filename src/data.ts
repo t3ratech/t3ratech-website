@@ -1,5 +1,5 @@
 import React from "react";
-import { ArrowDown, ArrowUpRight, Bot, BrainCircuit, Facebook, FileText, Github, Globe2, Languages, Linkedin, Menu, MessageSquareText, Monitor, Moon, Palette, Receipt, Search, ShieldCheck, ShoppingBag, Store, Sun, Radar, Target, TrendingUp, Waves, Twitter, UsersRound, Workflow, X } from "lucide-react";
+import { ArrowDown, ArrowUpRight, Bot, Boxes, BrainCircuit, Cpu, Facebook, FileText, Github, Globe2, Languages, Linkedin, Menu, MessageSquareText, Monitor, Moon, Palette, Search, ShieldCheck, ShoppingBag, Store, Sun, Radar, TrendingUp, Waves, Twitter, UsersRound, Workflow, X } from "lucide-react";
 import gumroadProductsJson from "./data/gumroadProducts.json";
 import nftsJson from "./data/nfts.json";
 
@@ -131,7 +131,7 @@ export const impactPillars = [
   {
     label: "Products",
     title: "Reports, datasets, tools, agent packs, and lead research for working developers.",
-    body: "Gumroad packs, the T3rnel Browser extension, the free MCP Session Bridge, and T3rnel Intelligence MCP give African and global technologists practical starting points.",
+    body: "Gumroad packs, the T3rnel Browser extension, the free MCP Session Bridge, and the open-source T3rnel Agent OS give African and global technologists practical starting points.",
   },
   {
     label: "Agent tools",
@@ -162,9 +162,9 @@ export const technologyCards = [
     icon: BrainCircuit,
   },
   {
-    title: "T3rnel Intelligence MCP",
-    body: "An MCP server for evidence-backed company lead research, scoring, and reporting using public search APIs and customer-supplied inputs.",
-    icon: Target,
+    title: "T3rnel Agent OS",
+    body: "An open-source agent operating system in Rust: LLM agents with persistent memory, skills, sandboxed tool execution, MCP integrations and a permission-controlled App Bridge for desktop apps.",
+    icon: Cpu,
   },
   {
     title: "T3rnel Document Intelligence",
@@ -179,7 +179,8 @@ export const technologyHighlights = [
   "Gumroad products",
   "MCP Session Bridge",
   "T3rnel Browser",
-  "T3rnel Intelligence MCP",
+  "T3rnel Agent OS",
+  "T3rnel Marketplace",
   "T3rnel Document Intelligence",
   "Chrome Web Store",
   "Agent swarms",
@@ -453,25 +454,6 @@ export const wavepayProduct: McpProduct = {
   icon: Waves,
 };
 
-export const t3rnelIntelligenceProduct: McpProduct = {
-  name: "T3rnel Intelligence MCP",
-  tagline: "Evidence-backed lead research, scoring, and reporting through an MCP server.",
-  description:
-    "A rate-limited Streamable HTTP MCP server. An AI client describes an ideal-customer profile and any industry, country, company size, technologies, keywords, or buying signals; the server returns a small set of scored company leads with source links, confidence, and a recommended outreach angle.",
-  url: "",
-  sourceUrl: "",
-  skill: {
-    name: "t3rnel-intelligence",
-    url: "",
-    registryUrl: "",
-    summary:
-      "Lead research through public search APIs and customer-supplied inputs. The toolset is designed to return evidence-backed company prospects, not to scrape LinkedIn, automate outreach, or fabricate contact details.",
-  },
-  listings: [],
-  installCommand: `export T3RNEL_INTELLIGENCE_BASE_URL="https://YOUR_WORKER_HOST"; curl -H "Authorization: Bearer $T3RNEL_INTELLIGENCE_API_TOKEN" "$T3RNEL_INTELLIGENCE_BASE_URL/health"`,
-  icon: Target,
-};
-
 export const t3rnelDocumentIntelligenceProduct: McpProduct = {
   name: "T3rnel Document Intelligence",
   tagline: "Evidence-backed receipt and invoice extraction through an MCP server.",
@@ -491,37 +473,6 @@ export const t3rnelDocumentIntelligenceProduct: McpProduct = {
   ],
   installCommand: `export T3RNEL_DOCUMENT_INTELLIGENCE_URL="https://t3rnel-document-intelligence.t3ratech.workers.dev"; curl -H "Authorization: Bearer $T3RNEL_DOCUMENT_INTELLIGENCE_CREDENTIAL" "$T3RNEL_DOCUMENT_INTELLIGENCE_URL/health"`,
   icon: FileText,
-};
-
-/**
- * T3rnel Business Intelligence.
- *
- * Deliberately described as "in development" rather than launched. The product
- * is real and building, but claiming availability before it ships is the kind of
- * copy that costs trust with exactly the accountants and fleet owners this
- * depends on. No fiscalisation claim appears here either: ZIMRA validation is
- * an external approval, and "ZIMRA compliant" is not ours to say until it lands.
- */
-export const t3rnelBusinessIntelligenceProduct: McpProduct = {
-  name: "T3rnel Business Intelligence",
-  tagline: "Invoicing, receipts and expenses for Zimbabwean businesses and drivers.",
-  description:
-    "One ledger for gig drivers, fleet owners and small businesses. Scan a receipt, capture an EcoCash SMS, issue an invoice, and export records an accountant accepts \u2014 in USD and ZiG, working offline, delivered over WhatsApp.",
-  url: "",
-  sourceUrl: "https://github.com/t3ratech/t3rnel/tree/main/products/apps/t3rnel-business-intelligence",
-  skill: {
-    name: "t3rnel-business-intelligence",
-    url: "https://github.com/t3ratech/t3rnel/tree/main/products/apps/t3rnel-business-intelligence",
-    registryUrl: "",
-    summary:
-      "Money is integer minor units. Every entry keeps the rate, its source and its date.",
-  },
-  listings: [
-    { label: "Source", url: "https://github.com/t3ratech/t3rnel/tree/main/products/apps/t3rnel-business-intelligence" },
-    { label: "Design", url: "https://github.com/t3ratech/t3rnel/blob/main/docs/ideas/zimbabwe-invoice-receipt-system.md" },
-  ],
-  installCommand: "",
-  icon: Receipt,
 };
 
 /**
@@ -601,13 +552,13 @@ export const navItems: NavItem[] = [
   { path: "/", label: "Home" },
   { path: "/extensions", label: "Browser & Extensions", group: "Products" },
   { path: "/mcp", label: "MCP Bridge", group: "Products" },
-  { path: "/t3rnel-intelligence", label: "T3rnel Intelligence", group: "Products" },
   { path: "/document-intelligence", label: "Document Intelligence", group: "Products" },
-  { path: "/business-intelligence", label: "Business Intelligence", group: "Products" },
   { path: "/market-pulse", label: "Market Pulse", group: "Products" },
   { path: "/wavepay", label: "WavePay", group: "Products" },
   { path: "/sitesmith", label: "Sitesmith", group: "Products" },
   { path: "/konekted", label: "Konekted", group: "Products" },
+  { path: "/agent-os", label: "Agent OS", group: "Products" },
+  { path: "/marketplace", label: "Marketplace", group: "Products" },
   { path: "/skills", label: "Agent Skills" },
   { path: "/nfts", label: "NFTs" },
   { path: "/gumroad", label: "Gumroad" },
@@ -629,12 +580,12 @@ export const exploreLinks: PageLink[] = [
   { path: "/gumroad", label: "Gumroad", description: "Reports, datasets, courses and digital products.", icon: ShoppingBag },
   { path: "/chrome", label: "Chrome", description: "T3rnel Browser extension.", icon: Monitor },
   { path: "/mcp", label: "MCP", description: "MCP Session Bridge for AI coding assistants.", icon: Bot },
-  { path: "/t3rnel-intelligence", label: "T3rnel Intelligence", description: "Evidence-backed lead research and scoring.", icon: Target },
   { path: "/document-intelligence", label: "T3rnel Document Intelligence", description: "Evidence-backed receipt and invoice extraction.", icon: FileText },
-  { path: "/business-intelligence", label: "T3rnel Business Intelligence", description: "Invoicing, receipts and expenses for Zimbabwean businesses and drivers.", icon: Receipt },
   { path: "/wavepay", label: "WavePay", description: "Merchant payments on PayNow and PayPal — for apps, extensions, games and agents.", icon: Waves },
   { path: "/sitesmith", label: "Sitesmith", description: "Websites built before you pay, with the work that gets a business found.", icon: Globe2 },
   { path: "/konekted", label: "Konekted", description: "Zimbabwe's super-app: services with bidding, jobs, property, shop and classifieds.", icon: Store },
+  { path: "/agent-os", label: "T3rnel Agent OS", description: "Open-source agent operating system in Rust — memory, skills, sandboxed tools and audited desktop access.", icon: Cpu },
+  { path: "/marketplace", label: "T3rnel Marketplace", description: "Signed plugins, skills and connectors for the Agent OS — SHA-512 verified bundles.", icon: Boxes },
   { path: "/market-pulse", label: "Market Pulse", description: "The verified directory and yellow pages for the agent economy.", icon: TrendingUp },
   { path: "/skills", label: "Agent Skills", description: "Battle-tested skills that teach agents how to use our products.", icon: BrainCircuit },
 ];

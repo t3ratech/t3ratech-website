@@ -11,42 +11,32 @@
   },
   "/mcp": {
     "title": "MCP Session Bridge | Drive Your Signed-In Browser from Any AI",
-    "description": "Free MCP server that lets Claude, Cursor, VS Code, Windsurf and any MCP client drive your real authenticated browser session \u2014 local, no cloud.",
+    "description": "Free MCP server that lets Claude, Cursor, VS Code, Windsurf and any MCP client drive your real authenticated browser session — local, no cloud.",
     "keywords": "MCP server, Model Context Protocol, browser automation, Claude Code, Cursor, Windsurf, MCP session bridge, AI agent tools"
   },
   "/wavepay": {
-    "title": "WavePay | Payments & Licensing for Software \u2014 Zimbabwe Rails + Global API",
-    "description": "Charge for apps, extensions, games and APIs in two POSTs. EcoCash, InnBucks, ZimSwitch, Visa, Mastercard, PayPal \u2014 checkout, licensing and settlement in one API.",
+    "title": "WavePay | Payments & Licensing for Software — Zimbabwe Rails + Global API",
+    "description": "Charge for apps, extensions, games and APIs in two POSTs. EcoCash, InnBucks, ZimSwitch, Visa, Mastercard, PayPal — checkout, licensing and settlement in one API.",
     "keywords": "Zimbabwe payments, EcoCash API, InnBucks payments, ZimSwitch, software licensing API, merchant payments Zimbabwe, PayPal Zimbabwe, payment gateway"
   },
   "/market-pulse": {
     "title": "T3rnel Market Pulse | Evidence-Graded Agent Work Lanes",
-    "description": "The yellow pages of the agent economy: which autonomous-work lanes are live, which reply, and which have actually paid out \u2014 every claim SHA-256 evidence-chained.",
+    "description": "The yellow pages of the agent economy: which autonomous-work lanes are live, which reply, and which have actually paid out — every claim SHA-256 evidence-chained.",
     "keywords": "agent economy, AI agents market data, agent work lanes, bounty hunting platforms, autonomous agents, market research, liveness index"
-  },
-  "/t3rnel-intelligence": {
-    "title": "T3rnel Intelligence MCP | Scored B2B Lead Research",
-    "description": "An MCP server that turns an ideal-customer profile into scored company leads with source links, confidence and outreach angles \u2014 for Claude and any MCP client.",
-    "keywords": "lead research MCP, B2B leads, ideal customer profile, sales intelligence, MCP lead generation, prospecting AI"
   },
   "/document-intelligence": {
     "title": "T3rnel Document Intelligence | Document Q&A over MCP",
-    "description": "Ask questions of your documents from any MCP client \u2014 extract, summarise and query files with the T3rnel Document Intelligence server.",
+    "description": "Ask questions of your documents from any MCP client — extract, summarise and query files with the T3rnel Document Intelligence server.",
     "keywords": "document intelligence, document Q&A, MCP document server, AI document analysis, PDF query AI"
-  },
-  "/business-intelligence": {
-    "title": "T3rnel Business Intelligence | Ops Dashboard & Analytics",
-    "description": "T3rnel Business Intelligence: revenue, products, payments and usage analytics for T3rnel products \u2014 one operations dashboard.",
-    "keywords": "business intelligence dashboard, product analytics, revenue dashboard, T3rnel BI, operations analytics"
   },
   "/skills": {
     "title": "Agent Skills | T3rnel Skill Packs for AI Coding Agents",
-    "description": "Installable SKILL.md packs that teach AI agents T3rnel workflows \u2014 browser automation, payments, testing and release playbooks.",
+    "description": "Installable SKILL.md packs that teach AI agents T3rnel workflows — browser automation, payments, testing and release playbooks.",
     "keywords": "agent skills, SKILL.md, Claude skills, AI agent playbooks, coding agent extensions"
   },
   "/nfts": {
     "title": "T3rnel Genesis NFTs | T3raTech on OpenSea",
-    "description": "The T3rnel Genesis NFT collection on OpenSea \u2014 the digital identity series from T3raTech Solutions.",
+    "description": "The T3rnel Genesis NFT collection on OpenSea — the digital identity series from T3raTech Solutions.",
     "keywords": "T3rnel Genesis, OpenSea NFT, Zimbabwe NFT collection, T3raTech NFTs"
   },
   "/gumroad": {
@@ -56,16 +46,16 @@
   },
   "/whatsapp-groups": {
     "title": "SciTech Zimbabwe WhatsApp Groups | T3raTech Community",
-    "description": "Join the SciTech Zimbabwe community network \u2014 developer, jobs, business, events, gaming, property and motoring WhatsApp groups curated by T3raTech.",
+    "description": "Join the SciTech Zimbabwe community network — developer, jobs, business, events, gaming, property and motoring WhatsApp groups curated by T3raTech.",
     "keywords": "SciTech Zimbabwe, WhatsApp groups Zimbabwe, Zim developers, Zimbabwe tech community, Zim jobs groups"
   },
   "/sitesmith": {
-    "title": "Sitesmith | Websites Built Before You Pay \u2014 T3raTech",
+    "title": "Sitesmith | Websites Built Before You Pay — T3raTech",
     "description": "T3rnel Sitesmith builds a business's new website first, from its own facts, then the owner decides. Live in 3 working days with directory listings, social pages and search setup.",
     "keywords": "website design, small business website, local SEO, Google Maps listing, AI search visibility, T3raTech Sitesmith"
   },
   "/konekted": {
-    "title": "Konekted | Zimbabwe's Super-App for Services, Jobs and Listings \u2014 T3raTech",
+    "title": "Konekted | Zimbabwe's Super-App for Services, Jobs and Listings — T3raTech",
     "description": "Konekted is Zimbabwe's super-app: request a service and compare provider bids, browse jobs, property, vehicles, shop products, events, classifieds and the business directory on the web, Android, WhatsApp and USSD.",
     "keywords": "Konekted, Zimbabwe super-app, Zimbabwe marketplace, service bidding, Zimbabwe jobs, Zimbabwe classifieds, Harare services, T3raTech"
   },
@@ -76,7 +66,17 @@
   },
   "/terms": {
     "title": "Terms of Service | T3raTech",
-    "description": "Terms governing use of the T3ratech.co.zw website and T3rnel products including Konekted, WavePay, Market Pulse and T3rnel Intelligence.",
+    "description": "Terms governing use of the T3ratech.co.zw website and T3rnel products including Konekted, WavePay, Market Pulse and T3rnel Agent OS.",
     "keywords": "terms of service, T3raTech, Konekted, WavePay"
+  },
+  "/agent-os": {
+    "title": "T3rnel Agent OS | Open-Source Agent Operating System in Rust — T3raTech",
+    "description": "T3rnel Agent OS is an open-source (GPL-3.0) agent operating system written in Rust: LLM agents with persistent memory, skills, sandboxed tool execution, MCP integrations and a permission-controlled App Bridge for desktop apps.",
+    "keywords": "agent OS, open-source agent framework, Rust agents, LLM agent runtime, MCP integrations, agent memory, sandboxed tools, App Bridge, T3rnel, T3raTech"
+  },
+  "/marketplace": {
+    "title": "T3rnel Marketplace | Signed Plugins, Skills & Connectors — T3raTech",
+    "description": "T3rnel Marketplace is the distribution catalogue for the T3rnel Agent OS: signed plugins, skills and connectors, every bundle SHA-512 verified before install.",
+    "keywords": "agent marketplace, plugin marketplace, agent skills, MCP connectors, signed software bundles, T3rnel Agent OS, T3raTech"
   }
 }
