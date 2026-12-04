@@ -1,55 +1,67 @@
 import { useEffect } from "react";
-import { ArrowUpRight, Check } from "lucide-react";
+import { Link } from "react-router-dom";
+import { Check } from "lucide-react";
+import { ProductSpecLayout } from "../components/ProductSpecLayout";
 
 const SITE = "https://konekted.t3ratech.co.zw";
 
 export function Konekted() {
   useEffect(() => {
-    document.title = "Konekted — Zimbabwe's super-app | T3raTech";
+    document.title = "Konekted — Services, directory, deliveries & MCP | Teratech Solutions";
   }, []);
 
   return (
-    <section className="store-section page-section mcp-section" aria-labelledby="konekted-title">
-      <div className="section-inner">
-        <div className="section-heading">
-          <p className="section-label">Marketplace and services</p>
-          <h2 id="konekted-title">Konekted</h2>
-          <p className="technology-lead">Zimbabwe&apos;s super-app: find a service, compare bids, browse what is for sale.</p>
-          <p className="chrome-description">
-            Konekted puts on-demand services, jobs, deliveries, property, vehicles, gadgets, shop products,
-            events, a business directory and classifieds in one place. It reaches people through a public
-            website, Flutter apps for customers and providers, an administration console and an official
-            WhatsApp Business channel, all running on one Rust platform on Cloudflare Workers.
-          </p>
+    <ProductSpecLayout
+      eyebrow="Marketplace and services"
+      titleId="konekted-title"
+      title="Konekted"
+      tagline="Bid for services, discover verified small businesses, coordinate deliveries, and access every workflow via MCP."
+      lead="Konekted brings service bidding, a searchable small business directory, deliveries, jobs, property, vehicles, gadgets, shop products, and classifieds into one platform—reachable on web, Flutter apps, WhatsApp Business, zero-data USSD, and MCP."
+      primaryAction={{ label: "Open konekted.t3ratech.co.zw", url: SITE }}
+      asideTitle="Platform Stack"
+      asideBadge="Web · USSD · MCP"
+      asideContent={
+        <div className="spec-rail-stats">
+          <div className="spec-stat-row">
+            <span>Channels</span>
+            <strong>Web · Apps · WhatsApp · USSD · MCP</strong>
+          </div>
+          <div className="spec-stat-row">
+            <span>Backend</span>
+            <strong>Rust Workers + Neon PG</strong>
+          </div>
+          <div className="spec-stat-row">
+            <span>Payments</span>
+            <strong>
+              <Link className="text-link" to="/wavepay">WavePay</Link>
+            </strong>
+          </div>
         </div>
-
-        <div className="chrome-card mcp-card">
-          <h3>What you can do</h3>
-          <ul className="chrome-feature-list">
-            <li><Check size={18} strokeWidth={2.2} /> Request a service and compare the bids providers send, then accept the one you want.</li>
-            <li><Check size={18} strokeWidth={2.2} /> Browse news, jobs, events, the business directory, classifieds, property, shop products and vehicles, each searchable by category, place and price.</li>
-            <li><Check size={18} strokeWidth={2.2} /> Providers set up a profile, bid on open jobs, complete them and collect ratings.</li>
-            <li><Check size={18} strokeWidth={2.2} /> Use the same menus from WhatsApp or USSD, with no data needed for USSD.</li>
-          </ul>
-
-          <h3>Built on</h3>
-          <ul className="chrome-feature-list">
-            <li><Check size={18} strokeWidth={2.2} /> Rust Workers over a shared domain model, with Neon PostgreSQL for the data.</li>
-            <li><Check size={18} strokeWidth={2.2} /> Payments through <a className="text-link" href="/wavepay">WavePay</a>.</li>
-            <li><Check size={18} strokeWidth={2.2} /> Places shown as suburb and city or town, never as coordinates.</li>
-          </ul>
-
-          <p className="chrome-description">
-            <a className="text-link" href={SITE} target="_blank" rel="noreferrer">
-              Open konekted.t3ratech.co.zw <ArrowUpRight size={14} style={{ verticalAlign: "middle" }} />
-            </a>{" "}
-            ·{" "}
-            <a className="text-link" href={`${SITE}/services`} target="_blank" rel="noreferrer">Services</a>
-            {" "}·{" "}
-            <a className="text-link" href={`${SITE}/developers`} target="_blank" rel="noreferrer">For developers and agents</a>
-          </p>
-        </div>
+      }
+      asideLinks={[
+        { label: "konekted.t3ratech.co.zw", url: SITE },
+        { label: "Services", url: `${SITE}/services` },
+        { label: "For developers and agents", url: `${SITE}/developers` },
+      ]}
+    >
+      <div className="spec-section">
+        <h3>What you can do</h3>
+        <ul className="chrome-feature-list">
+          <li><Check size={17} strokeWidth={2.2} /> <strong>Bid for services</strong> — post what you need once, compare transparent provider quotes side-by-side, hire, and rate completed work.</li>
+          <li><Check size={17} strokeWidth={2.2} /> <strong>Directory for small businesses</strong> — discover verified local shops, mechanics, clinics, salons, and contractors indexed cleanly by category and suburb.</li>
+          <li><Check size={17} strokeWidth={2.2} /> <strong>Deliveries &amp; classifieds</strong> — dispatch couriers and shop deliveries, or browse jobs, property, vehicles, gadgets, and events.</li>
+          <li><Check size={17} strokeWidth={2.2} /> <strong>Same menus on WhatsApp &amp; USSD</strong> — place requests or browse listings even without mobile data.</li>
+        </ul>
       </div>
-    </section>
+
+      <div className="spec-section">
+        <h3>Built for humans and AI agents</h3>
+        <ul className="chrome-feature-list">
+          <li><Check size={17} strokeWidth={2.2} /> <strong>MCP-ready platform</strong> — coding assistants and autonomous agents can search directory listings, compare quotes, and inspect categories programmatically.</li>
+          <li><Check size={17} strokeWidth={2.2} /> Powered by Rust Workers over a shared domain model and Neon PostgreSQL.</li>
+          <li><Check size={17} strokeWidth={2.2} /> End-to-end settlement and escrow handled by <Link className="text-link" to="/wavepay">WavePay</Link>.</li>
+        </ul>
+      </div>
+    </ProductSpecLayout>
   );
 }

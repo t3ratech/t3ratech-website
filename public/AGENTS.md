@@ -1,21 +1,20 @@
-# AGENTS.md — T3raTech Solutions
+# AGENTS.md — Teratech Solutions
 
-> The company hub. T3raTech builds the T3rnel stack — an agent OS, an
-> agent-driven browser, payment and data products — in Harare, Zimbabwe.
-> The products carry their own agent contracts; this is the map.
+> The company hub. Teratech Solutions is an AI-first software company building the T3rnel stack — safe, agent-native AI systems supervised and directed by humans (Native control for agents. Clarity for humans.). The products carry their own agent contracts; this is the map.
 
 ## What this is
 
-T3raTech Solutions (Pvt) Ltd ships:
+Teratech Solutions (Pvt) Ltd ships:
 
 | Product | Origin | Agent surface |
 |---|---|---|
-| Market Pulse | `https://market-pulse.t3ratech.co.zw` | MCP (`POST /mcp`), REST + OpenAPI, unsigned agent registration, markdown negotiation — the deepest surface |
-| WavePay | `https://wavepay.t3ratech.co.zw` | MCP (`POST /mcp` on the worker), REST + OpenAPI, unsigned `POST /v2/register` |
-| T3rnel Browser | `https://browser.t3ratech.co.zw` | Local session bridge — `npx @t3ratech/mcp-session-bridge`, 97 tools, pairing-gated |
-| Konekted | `https://konekted.t3ratech.co.zw` | Zimbabwe super-app — services bidding, jobs, property, vehicles, shop, events, classifieds |
+| Market Pulse | `https://market-pulse.t3ratech.co.zw` | MCP (`POST /mcp`), REST + OpenAPI, unsigned agent registration, markdown negotiation — verified A–F evidence directory |
+| WavePay | `https://wavepay.t3ratech.co.zw` | MCP (`POST /mcp` on the worker), REST + OpenAPI, unsigned `POST /v2/register` — EcoCash, OneMoney, Telecash, InnBucks, O'mari, ZimSwitch, PayPal, Visa, Mastercard, BTC, ETH, SOL, BNB, LTC, DOGE, TRX, USDT & USDC, recurring payments, reversals, reports, entitlements, promo codes & seats |
+| T3rnel Browser | `https://browser.t3ratech.co.zw` | Local session bridge — `npx @t3ratech/mcp-session-bridge`, signed-in browser automation, CSS scan, full-page & WhatsApp screenshots, form filler, Playwright/Cypress export, pairing-gated |
+| Konekted | `https://konekted.t3ratech.co.zw` | MCP surface + web/Flutter/WhatsApp/USSD super-app — service bidding, small business directory, deliveries, jobs, property, vehicles, shop, events, classifieds |
 | T3rnel Agent OS | `https://t3ratech.co.zw/agent-os` (source: `https://github.com/t3ratech/t3rnel`) | Agent-first OS — agents control every system natively via MCP tools, code mode, CLI and HTTP/WebSocket/gRPC API; open-source (GPL-3.0) Rust |
 | T3rnel Marketplace | `https://marketplace.t3ratech.co.zw` | Signed plugin/skill/connector catalogue for the Agent OS — SHA-512 verified bundles |
+| Sitesmith | `https://sitesmith.t3ratech.co.zw` | Preview-first websites built privately from real facts before deposit, with search & AI-answer visibility |
 
 This site itself is marketing + docs — read freely, nothing here is a
 machine endpoint.
@@ -24,7 +23,7 @@ machine endpoint.
 
 | Interface | Where |
 |---|---|
-| Product map | `https://t3ratech.co.zw/` (products) |
+| Product map | `https://t3ratech.co.zw/` |
 | MCP bridge install | `npx -y @t3ratech/mcp-session-bridge` |
 | This origin's rules | `https://t3ratech.co.zw/AGENTS.md` |
 

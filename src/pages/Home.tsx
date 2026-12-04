@@ -1,187 +1,203 @@
-import { useEffect, useState } from "react";
+import { useEffect, useState, type MouseEvent } from "react";
 import { Link } from "react-router-dom";
-import { ArrowUpRight } from "lucide-react";
+import { ArrowDownRight } from "lucide-react";
 import {
-  exploreLinks,
-  impactPillars,
-  technologyCards,
+  ecosystemPrinciples,
+  socialLinks,
   technologyHighlights,
   values,
-  socialLinks,
 } from "../data";
-import { Constellation } from "../components/Constellation";
-import { RobotSentinel, type RobotTarget } from "../components/RobotSentinel";
+import { LaunchpadBox } from "../components/LaunchpadBox";
+import { HeroPrismStage } from "../components/HeroPrismStage";
+import { SystemsWorkbench } from "../components/SystemsWorkbench";
+import { ProductWindows } from "../components/ProductWindows";
+
+const colophonGroups = [
+  { id: "all", label: "All Technologies" },
+  { id: "agentic", label: "Agentic & Code Mode" },
+  { id: "runtime", label: "Runtime & Settlement" },
+] as const;
+
+type ColophonFilter = (typeof colophonGroups)[number]["id"];
+
+const agenticTags = new Set([
+  "Agent-first OS",
+  "Code mode",
+  "MCP tools",
+  "MCP Session Bridge",
+  "A2A protocol",
+  "Agent swarms",
+  "WASM skills",
+  "Capability tokens",
+  "Human approval gates",
+  "App Bridge",
+  "RBAC",
+  "Tamper-evident audit chain",
+  "Playwright & Cypress export",
+  "Patrol UI testing",
+  "LLM guardrails",
+  "Knowledge graphs",
+  "LanceDB & Vector search",
+  "AGENTS.md & llms.txt",
+]);
+
+function handleGlowMove(event: MouseEvent<HTMLElement>) {
+  const el = event.currentTarget;
+  const rect = el.getBoundingClientRect();
+  el.style.setProperty("--mx", `${((event.clientX - rect.left) / rect.width) * 100}%`);
+  el.style.setProperty("--my", `${((event.clientY - rect.top) / rect.height) * 100}%`);
+}
 
 export function Home() {
   useEffect(() => {
-    document.title = "T3raTech Solutions | African Software Systems";
+    document.title = "Teratech Solutions | AI-First Software Company";
   }, []);
 
-  const [robotTarget, setRobotTarget] = useState<RobotTarget>(null);
+  const [colophonFilter, setColophonFilter] = useState<ColophonFilter>("all");
+
+  const filteredHighlights = technologyHighlights.filter((tag) => {
+    if (colophonFilter === "all") return true;
+    if (colophonFilter === "agentic") return agenticTags.has(tag);
+    return !agenticTags.has(tag);
+  });
 
   return (
     <>
-      {/* ── Constellation hero ─────────────────────────────────────────── */}
-      <section className="constellation-hero" aria-label="T3raTech product constellation">
-        <div className="constellation-hero-overlay" />
-        <Constellation onHoverChange={setRobotTarget} />
+      {/* ── Movement 1: AI-First Software Company Hero + 3D Matrix ──────── */}
+      <section className="studio-hero" aria-label="Teratech Solutions introduction">
+        <div className="section-inner studio-hero-grid">
+          <div className="studio-hero-copy">
+            <p className="kicker">AI-First Software Company</p>
+            <h1>Teratech Solutions</h1>
+            <p className="hero-tagline">Native control for agents. Clarity for humans.</p>
+            <p className="studio-lead">
+              We build safe, agent-native AI systems directed and managed by humans — spanning an
+              agent-first OS, signed-in browser automation, multi-rail payments, and verified work
+              indexes.
+            </p>
 
-        {/* Top-left compact brand panel — pointer-events:none so it never blocks nodes */}
-        <div className="constellation-hero-content">
-          <p className="kicker">Build in Africa, for Africa</p>
-          <h1>T3raTech Solutions</h1>
-          <p className="constellation-hero-copy">
-            A proudly Zimbabwean and African software company building digital systems for civic
-            voice, inclusive commerce, agentic software delivery, and connected technology
-            communities.
-          </p>
+            <LaunchpadBox />
 
-          {/*
-            The socials belong to the column the words are in.
-
-            They were a sibling of the brand block, pinned to the hero's bottom-left
-            corner. In the stacked layout that put them on top of the last lines of the
-            paragraph, and every attempt to unpin them fought a rule from another
-            breakpoint. Nested here they follow the copy in both layouts by construction,
-            with no positioning to undo.
-          */}
-          <div className="constellation-socials">
-            {socialLinks.map((social) => {
-              const Icon = social.icon;
-              return (
-                <a
-                  key={social.name}
-                  href={social.url}
-                  target="_blank"
-                  rel="noreferrer"
-                  aria-label={social.name}
-                  title={social.name}
-                >
-                  <Icon size={18} strokeWidth={2} />
-                </a>
-              );
-            })}
+            <div className="studio-hero-foot">
+              <div className="editorial-socials" aria-label="Official social channels">
+                {socialLinks.map((social) => {
+                  const Icon = social.icon;
+                  return (
+                    <a
+                      key={social.name}
+                      href={social.url}
+                      target="_blank"
+                      rel="noreferrer"
+                      aria-label={social.name}
+                      title={social.name}
+                    >
+                      <Icon size={17} strokeWidth={2} />
+                    </a>
+                  );
+                })}
+              </div>
+              <a className="text-link" href="#workbench">
+                <span>Jump to Constellation &amp; Sentinel</span>
+                <ArrowDownRight size={15} strokeWidth={2.2} />
+              </a>
+            </div>
           </div>
+
+          <HeroPrismStage />
         </div>
 
-        <p className="constellation-hint">Hover any node to explore</p>
-        <RobotSentinel target={robotTarget} />
-      </section>
-
-      {/* ── Existing sections (unchanged, current localhost style) ─────── */}
-      <section className="mission-strip" aria-label="Company mission">
-        <div className="section-inner mission-grid">
-          <div>
-            <p className="section-label">Company focus</p>
-            <h2>World-class software shaped around African realities.</h2>
-          </div>
-          <p>
-            T3raTech Solutions designs, builds, and delivers practical software, technology consulting,
-            strategic partnerships, and R&D. These systems translate that focus into tools for African
-            civic participation, economic access, and high-trust automation.
-          </p>
-        </div>
-      </section>
-
-      <section className="profile-section" aria-labelledby="profile-title">
-        <div className="section-inner profile-grid">
-          <div>
-            <p className="section-label">Mission</p>
-            <h2 id="profile-title">
-              We design, build, and deliver digital solutions tailored to Africa's challenges and opportunities.
-            </h2>
-          </div>
-          <div className="profile-copy">
-            <p>
-              Our mission is to deliver world-class software while fostering local talent, investing in
-              innovation, and forming strong strategic partnerships across the continent and beyond.
-            </p>
-            <p>
-              Our vision is to be Africa's most trusted and innovative software development and consulting
-              company, championing technology that solves real problems and uplifts communities.
-            </p>
-            <div className="values-list" aria-label="T3raTech values">
-              {values.map((value) => (
-                <span key={value}>{value}</span>
+        <div className="hero-pillars-band">
+          <div className="section-inner hero-pillars-grid">
+            <div className="hero-focus-summary">
+              <p className="section-label">Design Philosophy</p>
+              <p>
+                Agents should run inside real environments with clear human oversight—not guess
+                buttons in throwaway browsers—while merchants settle seamlessly across mobile money,
+                cards, PayPal, and 9 crypto networks.
+              </p>
+            </div>
+            <div className="hero-values-row" aria-label="Core engineering tenets">
+              {values.map((value, idx) => (
+                <div className="hero-value-cell" key={value}>
+                  <span className="hero-value-num">{String(idx + 1).padStart(2, "0")}</span>
+                  <span className="hero-value-name">{value}</span>
+                </div>
               ))}
             </div>
           </div>
         </div>
       </section>
 
-      <section className="impact-section" aria-labelledby="impact-title">
-        <div className="section-inner impact-grid">
-          <div>
-            <p className="section-label">African problem-solving</p>
-            <h2 id="impact-title">Software that meets people where the work already happens.</h2>
+      {/* ── Movement 2: Constellation & Single Robot Sentinel ───────────── */}
+      <SystemsWorkbench />
+
+      {/* ── Movement 3: Interactive Product Studio ──────────────────────── */}
+      <ProductWindows />
+
+      {/* ── Movement 4: Architecture Thesis & Complete Colophon ─────────── */}
+      <section className="impact-section" aria-labelledby="principles-title">
+        <div className="section-inner">
+          <div className="impact-top-header">
+            <p className="section-label">How Our Systems Think</p>
+            <h2 id="principles-title" className="single-line-heading">
+              Built around native control, human trust, and proof.
+            </h2>
+            <p className="impact-top-aside">
+              Less cloud middleware. Zero opaque ranking scores. Every surface works seamlessly for
+              both human operators and tool-calling agents.
+            </p>
           </div>
-          <div className="impact-rows">
-            {impactPillars.map((pillar) => (
-              <article className="impact-row" key={pillar.label}>
-                <span>{pillar.label}</span>
-                <div>
-                  <h3>{pillar.title}</h3>
-                  <p>{pillar.body}</p>
-                </div>
+
+          <div className="principles-cards-grid">
+            {ecosystemPrinciples.map((pillar) => (
+              <article
+                className="principle-card glow-card"
+                key={pillar.label}
+                onMouseMove={handleGlowMove}
+              >
+                <span className="principle-label">{pillar.label}</span>
+                <h3>{pillar.title}</h3>
+                <p>{pillar.body}</p>
               </article>
             ))}
           </div>
-        </div>
-      </section>
 
-      <section className="technology-section" id="technology" aria-labelledby="technology-title">
-        <div className="section-inner">
-          <div className="section-heading">
-            <p className="section-label">Bleeding-edge, practical engineering</p>
-            <h2 id="technology-title">Advanced technology is useful only when it makes real systems safer, faster, and clearer.</h2>
-            <p className="technology-lead">
-              We choose tools for resilience, scale, and speed of delivery. The point is not novelty for its own
-              sake; it is building systems that can serve real users, survive change, and keep moving.
-            </p>
-            <div className="technology-tags" aria-label="Technology highlights">
-              {technologyHighlights.map((item) => (
+          <div className="colophon-block dark-colophon">
+            <div className="colophon-header">
+              <div>
+                <p className="section-label">
+                  Engineering Colophon ({filteredHighlights.length})
+                </p>
+              </div>
+              <div className="colophon-controls">
+                <div className="segmented-tabs" role="group" aria-label="Filter stack layers">
+                  {colophonGroups.map((grp) => (
+                    <button
+                      key={grp.id}
+                      type="button"
+                      className={colophonFilter === grp.id ? "active" : undefined}
+                      onClick={() => setColophonFilter(grp.id)}
+                    >
+                      {grp.label}
+                    </button>
+                  ))}
+                </div>
+              </div>
+            </div>
+            <div className="technology-tags" aria-label="Complete architecture stack">
+              {filteredHighlights.map((item) => (
                 <span key={item}>{item}</span>
               ))}
             </div>
-          </div>
-          <div className="technology-grid">
-            {technologyCards.map((card) => {
-              const Icon = card.icon;
-              return (
-                <article key={card.title}>
-                  <Icon size={26} strokeWidth={2} />
-                  <h3>{card.title}</h3>
-                  <p>{card.body}</p>
-                </article>
-              );
-            })}
-          </div>
-        </div>
-      </section>
-
-      <section className="explore-section" aria-labelledby="explore-title">
-        <div className="section-inner">
-          <div className="section-heading">
-            <p className="section-label">Explore T3raTech</p>
-            <h2 id="explore-title">Everything we build, in one place.</h2>
-          </div>
-          <div className="explore-grid">
-            {exploreLinks.map((link) => {
-              const Icon = link.icon;
-              return (
-                <Link className="explore-card" to={link.path} key={link.path}>
-                  <span className="explore-icon">
-                    <Icon size={26} strokeWidth={2} />
-                  </span>
-                  <h3>{link.label}</h3>
-                  <p>{link.description}</p>
-                  <span className="explore-cta">
-                    Open {link.label}
-                    <ArrowUpRight size={16} strokeWidth={2.2} />
-                  </span>
-                </Link>
-              );
-            })}
+            <div className="colophon-footer-links">
+              <Link className="text-link" to="/skills">Read Agent Skills</Link>
+              <span aria-hidden="true">·</span>
+              <Link className="text-link" to="/gumroad">Browse Gumroad Packs</Link>
+              <span aria-hidden="true">·</span>
+              <a className="text-link" href="https://github.com/t3ratech" target="_blank" rel="noreferrer">
+                Open Source on GitHub
+              </a>
+            </div>
           </div>
         </div>
       </section>

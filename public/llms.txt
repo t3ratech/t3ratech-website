@@ -1,23 +1,27 @@
-# T3raTech Solutions
+# Teratech Solutions
 
-> Zimbabwean software company (Harare) building the T3rnel agent stack:
-> T3rnel Browser (97 MCP tools driving your real browser), WavePay (payments
-> + licensing API), Market Pulse (evidence-graded agent-work lanes),
-> Konekted (Zimbabwe's super-app), T3rnel Agent OS (the agent-first OS —
-> agents control every system natively via MCP, code mode, CLI and API) and
-> T3rnel Marketplace (signed plugins/skills/connectors), plus the SciTech
-> Zimbabwe community.
+> AI-First Software Company — Native control for agents. Clarity for humans.
+> Building safe, agent-native systems directed by humans:
+> T3rnel Agent OS (agent-first OS — agents control every system natively via MCP, code mode, CLI & API),
+> T3rnel Browser (signed-in browser automation, CSS scan, full-page & WhatsApp screenshots, form filler, test export),
+> MCP Session Bridge (`npx -y @t3ratech/mcp-session-bridge`),
+> WavePay (EcoCash, OneMoney, Telecash, InnBucks, O'mari, ZimSwitch, Visa, Mastercard, PayPal, BTC, ETH, SOL, BNB, LTC, DOGE, TRX, USDT, USDC + recurring payments, reversals, reports, entitlements, promo codes & seats via MCP),
+> Konekted (service bidding, small business directory, deliveries & MCP),
+> Market Pulse (evidence-graded A–F agent work index & MCP),
+> T3rnel Marketplace (SHA-512 signed bundles for Agent OS),
+> Sitesmith (preview-first websites with AI-answer visibility),
+> plus the SciTech Zimbabwe community.
 
 ## Docs
 
-- [Products](https://t3ratech.co.zw/): the product map
-- [T3rnel Browser](https://t3ratech.co.zw/extensions): 97-tool MCP browser extension
-- [MCP Session Bridge](https://t3ratech.co.zw/mcp): npx install, any MCP client
-- [Sitesmith](https://t3ratech.co.zw/sitesmith): websites built before the client pays, plus listings and search setup; full site at https://sitesmith.t3ratech.co.zw
-- [Konekted](https://t3ratech.co.zw/konekted): Zimbabwe's super-app for services with bidding, jobs, property, shop and classifieds; full site at https://konekted.t3ratech.co.zw
-- [T3rnel Agent OS](https://t3ratech.co.zw/agent-os): the agent-first OS — agents control every system natively via MCP, code mode, CLI and API; open-source (GPL-3.0) Rust; source at https://github.com/t3ratech/t3rnel
+- [Home](https://t3ratech.co.zw/): the interactive product map and system studio
+- [T3rnel Browser](https://t3ratech.co.zw/extensions): signed-in browser control, CSS scan, full-page WhatsApp screenshots & Playwright/Cypress test export
+- [MCP Session Bridge](https://t3ratech.co.zw/mcp): npx install, connect any MCP client to your live browser
+- [Sitesmith](https://t3ratech.co.zw/sitesmith): websites built before you pay, plus listings and AI visibility; full site at https://sitesmith.t3ratech.co.zw
+- [Konekted](https://t3ratech.co.zw/konekted): service bidding, small business directory, deliveries, jobs & MCP; full site at https://konekted.t3ratech.co.zw
+- [T3rnel Agent OS](https://t3ratech.co.zw/agent-os): agent-first OS — native control via MCP, code mode, CLI & API; open-source (GPL-3.0) Rust; source at https://github.com/t3ratech/t3rnel
 - [T3rnel Marketplace](https://t3ratech.co.zw/marketplace): signed plugins, skills and connectors for the Agent OS; catalogue at https://marketplace.t3ratech.co.zw
-- [WavePay](https://t3ratech.co.zw/wavepay): payments/licensing, agent-registerable
-- [Market Pulse](https://t3ratech.co.zw/market-pulse): graded agent work lanes
+- [WavePay](https://t3ratech.co.zw/wavepay): PayNow, PayPal & 9 crypto rails, billing, seats & MCP
+- [Market Pulse](https://t3ratech.co.zw/market-pulse): A–F graded agent work lanes & MCP directory
 - [Skills](https://t3ratech.co.zw/skills): SKILL.md packs for agents
 - [AGENTS.md](https://t3ratech.co.zw/AGENTS.md): the agent contract

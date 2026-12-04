@@ -1,35 +1,31 @@
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { Link, useLocation, Outlet } from "react-router-dom";
 import {
-  ArrowUpRight,
   Bot,
+  Boxes,
   ChevronDown,
+  Cpu,
   Facebook,
   FileText,
-  type LucideIcon,
   Github,
   Globe2,
-  Store,
   Heart,
   Linkedin,
   Menu,
   MessageSquareText,
-  Palette,
-  ShoppingBag,
-  Sun,
-  Moon,
   Monitor,
+  Palette,
+  Store,
   TrendingUp,
   Twitter,
   Waves,
-  Boxes,
-  Cpu,
   X,
+  type LucideIcon,
 } from "lucide-react";
 import {
   type NavItem,
+  exploreLinks,
   navItems,
-  socialLinks,
   themeOptions,
 } from "./data";
 import { useTheme } from "./hooks/useTheme";
@@ -91,6 +87,23 @@ export function Layout() {
   const menuToggleRef = useRef<HTMLButtonElement>(null);
   const mainRef = useRef<HTMLElement>(null);
   const footerRef = useRef<HTMLElement>(null);
+
+  const descriptionByPath = useMemo(() => {
+    const map = new Map<string, string>();
+    for (const item of exploreLinks) {
+      const key = item.path === "/chrome" ? "/extensions" : item.path;
+      map.set(key, item.description);
+    }
+    return map;
+  }, []);
+
+  const topNavGroups = useMemo(
+    () =>
+      buildNavGroups(
+        navItems.filter((item) => item.path !== "/privacy" && item.path !== "/terms"),
+      ),
+    [],
+  );
 
   const closeNavigation = () => {
     if (isMobileMenuOpen) {
@@ -176,10 +189,16 @@ export function Layout() {
           dropdownTriggerRef.current?.focus();
         }
       } else if (event.key === "Tab" && isMobileMenuOpen) {
-        const controls = Array.from(headerRef.current?.querySelectorAll<HTMLElement>(
-          'a[href], button:not([disabled]), [tabindex]:not([tabindex="-1"])'
-        ) ?? []).filter((element) => !element.closest("[hidden]") && element.getClientRects().length > 0
-          && window.getComputedStyle(element).visibility !== "hidden");
+        const controls = Array.from(
+          headerRef.current?.querySelectorAll<HTMLElement>(
+            'a[href], button:not([disabled]), [tabindex]:not([tabindex="-1"])',
+          ) ?? [],
+        ).filter(
+          (element) =>
+            !element.closest("[hidden]") &&
+            element.getClientRects().length > 0 &&
+            window.getComputedStyle(element).visibility !== "hidden",
+        );
         const index = controls.indexOf(document.activeElement as HTMLElement);
         if (index === -1 || (event.shiftKey ? index === 0 : index === controls.length - 1)) {
           event.preventDefault();
@@ -206,68 +225,93 @@ export function Layout() {
     <>
       <SeoManager />
       <ScrollToTop />
-      <a className="skip-link" href="#main-content">Skip to main content</a>
-      <header ref={headerRef} className={`site-header ${isMobileMenuOpen ? "menu-open" : ""}`} aria-label="Primary">
-        <Link className="brand" to="/" aria-label="T3raTech home" onClick={closeNavigation} aria-current={pathname === "/" ? "page" : undefined}>
+      <a className="skip-link" href="#main-content">
+        Skip to main content
+      </a>
+
+      <header
+        ref={headerRef}
+        className={`site-header ${isMobileMenuOpen ? "menu-open" : ""}`}
+        aria-label="Primary"
+      >
+        <Link
+          className="brand"
+          to="/"
+          aria-label="T3raTech home"
+          onClick={closeNavigation}
+          aria-current={pathname === "/" ? "page" : undefined}
+        >
           <span className="brand-mark" aria-hidden="true">
-            <img src="/assets/t3ratech-logo-white.png" alt="" />
+            <img src="/assets/t3ratech-tt-logo-visible.png" alt="" />
           </span>
           <span>T3raTech</span>
         </Link>
-        <div className="header-actions">
-          <nav ref={navigationRef} className="nav-links" id="primary-navigation" aria-label="Primary navigation" hidden={isMobile && !isMobileMenuOpen}>
-            {buildNavGroups(navItems).map((group) =>
-              group.type === "link" ? (
-                <Link
-                  to={group.item.path}
-                  key={group.item.path}
-                  className={pathname === group.item.path ? "active" : undefined}
-                  aria-current={pathname === group.item.path ? "page" : undefined}
-                  onClick={closeNavigation}
+
+        <nav
+          ref={navigationRef}
+          className="nav-links"
+          id="primary-navigation"
+          aria-label="Primary navigation"
+          hidden={isMobile && !isMobileMenuOpen}
+        >
+          {topNavGroups.map((group) =>
+            group.type === "link" ? (
+              <Link
+                to={group.item.path}
+                key={group.item.path}
+                className={pathname === group.item.path ? "active" : undefined}
+                aria-current={pathname === group.item.path ? "page" : undefined}
+                onClick={closeNavigation}
+              >
+                {group.item.label}
+              </Link>
+            ) : (
+              <div
+                className="nav-dropdown"
+                key={group.label}
+                ref={dropdownRef}
+                onBlur={(event) => {
+                  if (!event.currentTarget.contains(event.relatedTarget)) setIsProductsOpen(false);
+                }}
+              >
+                <button
+                  ref={dropdownTriggerRef}
+                  type="button"
+                  className={group.items.some((item) => item.path === pathname) ? "active" : undefined}
+                  aria-expanded={isProductsOpen}
+                  aria-controls="product-navigation"
+                  onClick={() => setIsProductsOpen((isOpen) => !isOpen)}
                 >
-                  {group.item.label}
-                </Link>
-              ) : (
-                <div
-                  className="nav-dropdown"
-                  key={group.label}
-                  ref={dropdownRef}
-                  onBlur={(event) => {
-                    if (!event.currentTarget.contains(event.relatedTarget)) setIsProductsOpen(false);
-                  }}
-                >
-                  <button
-                    ref={dropdownTriggerRef}
-                    type="button"
-                    className={group.items.some((item) => item.path === pathname) ? "active" : undefined}
-                    aria-expanded={isProductsOpen}
-                    aria-controls="product-navigation"
-                    onClick={() => setIsProductsOpen((isOpen) => !isOpen)}
-                  >
-                    {group.label}
-                    <ChevronDown size={14} strokeWidth={2.2} aria-hidden="true" />
-                  </button>
-                  <div className="nav-dropdown-content" id="product-navigation" hidden={!isProductsOpen}>
-                    {group.items.map((item) => {
-                      const Icon = productIcons[item.path];
-                      return (
-                        <Link
-                          to={item.path}
-                          key={item.path}
-                          className={pathname === item.path ? "active" : undefined}
-                          aria-current={pathname === item.path ? "page" : undefined}
-                          onClick={closeNavigation}
-                        >
-                          {Icon && <Icon size={20} strokeWidth={1.6} aria-hidden="true" />}
-                          {item.label}
-                        </Link>
-                      );
-                    })}
-                  </div>
+                  <span>{group.label}</span>
+                  <ChevronDown size={14} strokeWidth={2.2} aria-hidden="true" />
+                </button>
+                <div className="nav-dropdown-content" id="product-navigation" hidden={!isProductsOpen}>
+                  {group.items.map((item) => {
+                    const Icon = productIcons[item.path];
+                    const desc = descriptionByPath.get(item.path);
+                    return (
+                      <Link
+                        to={item.path}
+                        key={item.path}
+                        className={pathname === item.path ? "active" : undefined}
+                        aria-current={pathname === item.path ? "page" : undefined}
+                        onClick={closeNavigation}
+                      >
+                        {Icon && <Icon size={18} strokeWidth={1.8} aria-hidden="true" />}
+                        <span className="nav-mega-text">
+                          <span className="nav-mega-title">{item.label}</span>
+                          {desc && <span className="nav-mega-desc">{desc}</span>}
+                        </span>
+                      </Link>
+                    );
+                  })}
                 </div>
-              )
-            )}
-          </nav>
+              </div>
+            ),
+          )}
+        </nav>
+
+        <div className="header-actions">
           <div className="theme-toggle" aria-label="Color mode">
             {themeOptions.map((option) => {
               const Icon = option.icon;
@@ -281,11 +325,14 @@ export function Layout() {
                   title={`${option.label} mode`}
                   type="button"
                 >
-                  <Icon size={17} strokeWidth={2.2} />
+                  <Icon size={16} strokeWidth={2} />
                 </button>
               );
             })}
           </div>
+          <Link className="header-cta" to="/sitesmith" onClick={closeNavigation}>
+            Get Preview
+          </Link>
           <button
             aria-controls="primary-navigation"
             aria-expanded={isMobileMenuOpen}
@@ -298,7 +345,7 @@ export function Layout() {
             }}
             type="button"
           >
-            {isMobileMenuOpen ? <X size={22} strokeWidth={2.2} /> : <Menu size={22} strokeWidth={2.2} />}
+            {isMobileMenuOpen ? <X size={20} strokeWidth={2.2} /> : <Menu size={20} strokeWidth={2.2} />}
           </button>
         </div>
       </header>
@@ -309,65 +356,79 @@ export function Layout() {
 
       <footer className="site-footer" ref={footerRef}>
         <div className="section-inner">
-          <ShareBar />
-        </div>
-        <div className="section-inner footer-grid">
-          <div>
-            <Link className="brand footer-brand" to="/" aria-label="T3raTech home">
-              <span className="brand-mark" aria-hidden="true">
-                <img src="/assets/t3ratech-logo-white.png" alt="" />
-              </span>
-              <span>T3raTech Solutions</span>
-            </Link>
-            <p>Patriotism. Excellence. Innovation. Partnership.</p>
-            <p className="footer-subtext">Developed and supported by T3raTech Solutions (Pvt) Ltd</p>
+          <div className="footer-monument">
+            <p className="footer-subtext">Teratech Solutions (Pvt) Ltd.</p>
+            <ShareBar />
           </div>
-          <div className="footer-links">
-            <h4>Official Presence</h4>
-            <a href="mailto:support@t3ratech.co.zw">
-              <MessageSquareText size={16} strokeWidth={2.1} />
-              support@t3ratech.co.zw
-            </a>
-            <a href="https://www.facebook.com/t3ratech" target="_blank" rel="noreferrer">
-              <Facebook size={16} strokeWidth={2.1} />
-              Facebook
-            </a>
-            <a href="https://www.linkedin.com/company/t3ratech" target="_blank" rel="noreferrer">
-              <Linkedin size={16} strokeWidth={2.1} />
-              LinkedIn
-            </a>
-            <a href="https://t3rnel.gumroad.com/" target="_blank" rel="noreferrer">
-              <Globe2 size={16} strokeWidth={2.1} />
-              Gumroad Shop
-            </a>
-            <a href="https://github.com/t3ratech" target="_blank" rel="noreferrer">
-              <Github size={16} strokeWidth={2.1} />
-              GitHub Repository
-            </a>
-            <a href="https://x.com/t3ratech" target="_blank" rel="noreferrer">
-              <Twitter size={16} strokeWidth={2.1} />
-              Twitter / X
-            </a>
-            <a href="https://www.reddit.com/user/t3ratech/" target="_blank" rel="noreferrer">
-              <MessageSquareText size={16} strokeWidth={2.1} />
-              Reddit Profile
-            </a>
-            <a href="https://opensea.io/collection/t3rnel-genesis" target="_blank" rel="noreferrer">
-              <Palette size={16} strokeWidth={2.1} />
-              OpenSea NFT Collection
-            </a>
-            <a href="https://paypal.me/tkaviya" target="_blank" rel="noreferrer">
-              <Heart size={16} strokeWidth={2.1} />
-              Donate via PayPal
-            </a>
-            <Link to="/privacy">
-              <FileText size={16} strokeWidth={2.1} />
-              Privacy Policy
-            </Link>
-            <Link to="/terms">
-              <FileText size={16} strokeWidth={2.1} />
-              Terms of Service
-            </Link>
+
+          <div className="footer-columns">
+            <div className="footer-col">
+              <h4>Systems & Tools</h4>
+              <Link to="/extensions">Browser & Extensions</Link>
+              <Link to="/mcp">MCP Session Bridge</Link>
+              <Link to="/agent-os">T3rnel Agent OS</Link>
+              <Link to="/marketplace">T3rnel Marketplace</Link>
+              <Link to="/market-pulse">Market Pulse</Link>
+              <Link to="/wavepay">WavePay</Link>
+              <Link to="/sitesmith">Sitesmith</Link>
+              <Link to="/konekted">Konekted</Link>
+            </div>
+
+            <div className="footer-col">
+              <h4>Ecosystem & Legal</h4>
+              <Link to="/skills">Agent Skills</Link>
+              <Link to="/nfts">Genesis NFTs</Link>
+              <Link to="/gumroad">Gumroad Shop</Link>
+              <Link to="/whatsapp-groups">SciTech Zimbabwe</Link>
+              <Link to="/privacy">
+                <FileText size={14} strokeWidth={2} />
+                Privacy Policy
+              </Link>
+              <Link to="/terms">
+                <FileText size={14} strokeWidth={2} />
+                Terms of Service
+              </Link>
+            </div>
+
+            <div className="footer-col">
+              <h4>Official Presence</h4>
+              <a href="mailto:support@t3ratech.co.zw">
+                <MessageSquareText size={14} strokeWidth={2} />
+                support@t3ratech.co.zw
+              </a>
+              <a href="https://github.com/t3ratech" target="_blank" rel="noreferrer">
+                <Github size={14} strokeWidth={2} />
+                GitHub
+              </a>
+              <a href="https://www.linkedin.com/company/t3ratech" target="_blank" rel="noreferrer">
+                <Linkedin size={14} strokeWidth={2} />
+                LinkedIn
+              </a>
+              <a href="https://x.com/t3ratech" target="_blank" rel="noreferrer">
+                <Twitter size={14} strokeWidth={2} />
+                Twitter / X
+              </a>
+              <a href="https://www.facebook.com/t3ratech" target="_blank" rel="noreferrer">
+                <Facebook size={14} strokeWidth={2} />
+                Facebook
+              </a>
+              <a href="https://www.reddit.com/user/t3ratech/" target="_blank" rel="noreferrer">
+                <MessageSquareText size={14} strokeWidth={2} />
+                Reddit
+              </a>
+              <a href="https://t3rnel.gumroad.com/" target="_blank" rel="noreferrer">
+                <Globe2 size={14} strokeWidth={2} />
+                Gumroad
+              </a>
+              <a href="https://opensea.io/collection/t3rnel-genesis" target="_blank" rel="noreferrer">
+                <Palette size={14} strokeWidth={2} />
+                OpenSea
+              </a>
+              <a href="https://paypal.me/tkaviya" target="_blank" rel="noreferrer">
+                <Heart size={14} strokeWidth={2} />
+                Donate via PayPal
+              </a>
+            </div>
           </div>
         </div>
       </footer>

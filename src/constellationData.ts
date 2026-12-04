@@ -2,12 +2,8 @@
  * Constellation node definitions for the homepage.
  *
  * Primary nodes (products / community / shop / nfts) are interactive with
- * colored popups. Keyword nodes are dim green dots that brighten when a
- * connected primary node is hovered. Hovering a primary node draws tentacle
- * lines to its connected nodes.
- *
- * Product descriptions are pulled from the real data in data.ts so the
- * homepage matches t3ratech.co.zw content exactly.
+ * colored popups. Keyword nodes light up when a connected primary node is
+ * inspected or hovered.
  */
 
 import {
@@ -26,34 +22,21 @@ export type NodeKind = "product" | "community" | "shop" | "nft" | "keyword";
 export type ConstellationNode = {
   id: string;
   label: string;
-  /** percentage position within the constellation container, 0–100 */
   x: number;
   y: number;
   kind: NodeKind;
-  /** color for primary nodes; keywords are always green */
   color?: string;
   hasPopup: boolean;
-  /** Open the popup beside the node, to its right. For nodes in the middle band: above them the fixed header clips it, below-left it runs into the copy column. */
   popupSide?: "right";
   popup?: {
     title: string;
     tagline: string;
     description: string;
     link?: { label: string; url: string };
-    /**
-     * Where else this product can be had.
-     *
-     * A single link was enough while the extension lived in one place. It is now listed
-     * on four stores, and a reader who uses Firefox should not have to find that out by
-     * following a link to a page about Chrome.
-     */
     links?: { label: string; url: string }[];
   };
-  /** ids of nodes to draw tentacle lines to on hover */
   connections: string[];
 };
-
-/* ── colors ────────────────────────────────────────────────────────────── */
 
 export const NODE_COLORS = {
   keyword: "#19a866",
@@ -69,8 +52,6 @@ export const NODE_COLORS = {
   agentOs: "#f97316",
   marketplace: "#38bdf8",
 } as const;
-
-/* ── primary nodes ─────────────────────────────────────────────────────── */
 
 const primaryNodes: ConstellationNode[] = [
   {
@@ -130,17 +111,15 @@ const primaryNodes: ConstellationNode[] = [
     hasPopup: true,
     popup: {
       title: "SciTech Zimbabwe",
-      tagline: "A national WhatsApp network for builders, traders, and makers.",
+      tagline: "An active WhatsApp network for developers, job seekers, traders, and tech makers.",
       description:
-        "16 communities covering science, technology, software development, jobs, " +
-        "Web3, gaming, gadgets, property, events, and business — where useful signals " +
-        "travel faster than noise.",
+        "14 active rooms covering software development, STEM jobs, vehicles, real estate, gadgets, gaming, Web3, and business — where real opportunities move fast.",
       link: { label: "Join the network", url: scitechCommunityUrl },
     },
     connections: [
-      "scitech-zw", "developers", "jobs", "web3",
-      "womentech", "gadget-galaxy", "motoverse",
-      "property-portal", "events-plug", "business-news",
+      "scitech-zw", "developers", "jobs", "motoverse",
+      "web3", "gadget-galaxy", "property-portal",
+      "events-plug", "business-news",
     ],
   },
   {
@@ -156,8 +135,7 @@ const primaryNodes: ConstellationNode[] = [
       tagline: "Reports, datasets, tools, agent packs, and lead research.",
       description:
         `${gumroadProducts.length} digital products including agent skill packs, ` +
-        "templates, lead research reports, and developer tools — practical starting " +
-        "points for African and global technologists.",
+        "templates, lead research reports, and developer datasets ready to deploy.",
       link: { label: "Visit the shop", url: "https://t3rnel.gumroad.com/" },
     },
     connections: [
@@ -177,8 +155,7 @@ const primaryNodes: ConstellationNode[] = [
       title: "T3rnel Genesis Collection",
       tagline: `${nftSeriesList.length} series of agent-generated artwork minted on Base.`,
       description:
-        "Each piece represents a core component of the T3rnel Agent OS. " +
-        "Agent-generated digital collectibles on the Base network, listed on OpenSea.",
+        "Each piece represents a core module of the T3rnel Agent OS architecture, minted on Base and listed on OpenSea.",
       link: { label: "View on OpenSea", url: "https://opensea.io/collection/t3rnel-genesis" },
     },
     connections: [
@@ -236,9 +213,9 @@ const primaryNodes: ConstellationNode[] = [
     popupSide: "right",
     popup: {
       title: "T3rnel Sitesmith",
-      tagline: "Your new website, built before you pay a cent.",
+      tagline: "Your upgraded website built privately before you pay a cent.",
       description:
-        "We rebuild a business's website from its own facts and show it privately. Pay only if you like it.",
+        "We study your current site, build a private preview from your real business facts, and take it live in 3 days if you love it — complete with search and AI-assistant visibility.",
       link: { label: "Product page", url: "/sitesmith" },
       links: [
         { label: "Public site", url: "https://sitesmith.t3ratech.co.zw" },
@@ -259,13 +236,13 @@ const primaryNodes: ConstellationNode[] = [
     hasPopup: true,
     popup: {
       title: "Konekted",
-      tagline: "Zimbabwe's super-app for services, jobs and listings.",
+      tagline: "Service bidding, small business directory, deliveries, jobs, and MCP access.",
       description:
-        "Request a service and compare bids, or browse jobs, property, vehicles, shop products and classifieds on the web, Android, WhatsApp and USSD.",
+        "Compare service provider bids, discover verified small businesses, dispatch deliveries, and browse jobs, property, vehicles, and shop listings across web, Flutter apps, WhatsApp, USSD, and MCP.",
       link: { label: "Product page", url: "/konekted" },
       links: [{ label: "Public site", url: "https://konekted.t3ratech.co.zw" }],
     },
-    connections: ["service-bidding", "zimbabwe-marketplace", "whatsapp-ordering", "local-listings", "wavepay"],
+    connections: ["service-bidding", "zimbabwe-marketplace", "whatsapp-ordering", "local-listings", "wavepay", "mcp-bridge"],
   },
   {
     id: "agent-os",
@@ -277,9 +254,9 @@ const primaryNodes: ConstellationNode[] = [
     hasPopup: true,
     popup: {
       title: "T3rnel Agent OS",
-      tagline: "The agent-first OS — agents control every system natively.",
+      tagline: "The agent-first operating system: an environment where agents control every system natively.",
       description:
-        "An agent-first operating environment written in Rust. Agents don't just use applications — they run the machine: every system surface is controllable natively through MCP tools, code mode, the CLI and the API, inside a runtime with persistent memory, skills, sandboxed tool execution, permission gates and a tamper-evident audit chain. Self-hosted, open-source (GPL-3.0).",
+        "An environment built for AI agents from the ground up: agents operate filesystems, browsers, processes, windows, and services natively via MCP, code mode, CLI, and API with persistent memory and explicit permission gates.",
       link: { label: "Product page", url: "/agent-os" },
       links: [
         { label: "Source", url: "https://github.com/t3ratech/t3rnel/tree/main/products/os/t3rnel-agent-os" },
@@ -292,7 +269,7 @@ const primaryNodes: ConstellationNode[] = [
   },
   {
     id: "marketplace",
-    label: "Marketplace",
+    label: "T3rnel Marketplace",
     x: 80,
     y: 68,
     kind: "product",
@@ -302,7 +279,7 @@ const primaryNodes: ConstellationNode[] = [
       title: "T3rnel Marketplace",
       tagline: "Signed plugins, skills and connectors for the Agent OS.",
       description:
-        "The distribution catalogue for the Agent OS: first-party bundles that extend what an agent can do, each SHA-512 signed so an install can prove it is authentic.",
+        "A curated catalogue of first-party plugins, skills, and connectors that extend Agent OS capabilities — every bundle cryptographically signed with SHA-512 before install.",
       link: { label: "Product page", url: "/marketplace" },
       links: [
         { label: "Open catalogue", url: "https://marketplace.t3ratech.co.zw" },
@@ -312,13 +289,7 @@ const primaryNodes: ConstellationNode[] = [
   },
 ];
 
-/* ── keyword nodes ─────────────────────────────────────────────────────── */
-/* These are positioned in clusters near their parent products but also    */
-/* scattered across the field. All remain dim green.                       */
-
-// Manually positioned keyword nodes with explicit connections to parents.
 const positionedKeywords: ConstellationNode[] = [
-  // T3rnel Browser cluster (left area)
   { id: "browser-automation", label: "Browser automation", x: 10, y: 18, kind: "keyword", hasPopup: false, connections: [] },
   { id: "web-development", label: "Web development", x: 14, y: 40, kind: "keyword", hasPopup: false, connections: [] },
   { id: "react", label: "React", x: 30, y: 14, kind: "keyword", hasPopup: false, connections: [] },
@@ -333,7 +304,6 @@ const positionedKeywords: ConstellationNode[] = [
   { id: "integration-testing", label: "Integration testing", x: 28, y: 44, kind: "keyword", hasPopup: false, connections: [] },
   { id: "patrol", label: "Patrol", x: 20, y: 36, kind: "keyword", hasPopup: false, connections: [] },
 
-  // MCP Bridge cluster (center)
   { id: "mcp-tools", label: "MCP tools", x: 50, y: 36, kind: "keyword", hasPopup: false, connections: [] },
   { id: "a2a-protocol", label: "A2A protocol", x: 58, y: 30, kind: "keyword", hasPopup: false, connections: [] },
   { id: "agent-skills", label: "Agent skills", x: 42, y: 38, kind: "keyword", hasPopup: false, connections: [] },
@@ -341,10 +311,8 @@ const positionedKeywords: ConstellationNode[] = [
   { id: "human-approval", label: "Human approval gates", x: 55, y: 42, kind: "keyword", hasPopup: false, connections: [] },
   { id: "secure-apis", label: "Secure APIs", x: 46, y: 30, kind: "keyword", hasPopup: false, connections: [] },
 
-  // Shared infrastructure keywords (right area)
   { id: "evidence-backed", label: "Evidence-backed", x: 90, y: 48, kind: "keyword", hasPopup: false, connections: [] },
 
-  // WhatsApp cluster (bottom-left)
   { id: "scitech-zw", label: "SciTech Zimbabwe", x: 5, y: 58, kind: "keyword", hasPopup: false, connections: [] },
   { id: "developers", label: "Zim Developers", x: 8, y: 76, kind: "keyword", hasPopup: false, connections: [] },
   { id: "jobs", label: "SciTech Jobs", x: 22, y: 78, kind: "keyword", hasPopup: false, connections: [] },
@@ -356,7 +324,6 @@ const positionedKeywords: ConstellationNode[] = [
   { id: "events-plug", label: "Events Plug", x: 12, y: 88, kind: "keyword", hasPopup: false, connections: [] },
   { id: "business-news", label: "Business & News", x: 20, y: 72, kind: "keyword", hasPopup: false, connections: [] },
 
-  // Gumroad cluster (bottom-center)
   { id: "templates", label: "Templates", x: 38, y: 86, kind: "keyword", hasPopup: false, connections: [] },
   { id: "reports", label: "Reports", x: 52, y: 82, kind: "keyword", hasPopup: false, connections: [] },
   { id: "datasets", label: "Datasets", x: 48, y: 88, kind: "keyword", hasPopup: false, connections: [] },
@@ -364,54 +331,42 @@ const positionedKeywords: ConstellationNode[] = [
   { id: "test-automation", label: "Test automation", x: 42, y: 80, kind: "keyword", hasPopup: false, connections: [] },
   { id: "seo", label: "SEO metadata", x: 54, y: 88, kind: "keyword", hasPopup: false, connections: [] },
 
-  // WavePay cluster (center)
   { id: "merchant-portal", label: "Merchant portal", x: 60, y: 42, kind: "keyword", hasPopup: false, connections: [] },
   { id: "paynow-rails", label: "PayNow rails", x: 76, y: 42, kind: "keyword", hasPopup: false, connections: [] },
   { id: "paypal-rails", label: "PayPal rails", x: 78, y: 58, kind: "keyword", hasPopup: false, connections: [] },
   { id: "webhooks", label: "Signed webhooks", x: 58, y: 58, kind: "keyword", hasPopup: false, connections: [] },
 
-  // Sitesmith cluster (centre, between the browser and intelligence clusters)
   { id: "preview-sites", label: "Preview-first sites", x: 29, y: 54, kind: "keyword", hasPopup: false, connections: [] },
   { id: "local-seo", label: "Local SEO", x: 45, y: 54, kind: "keyword", hasPopup: false, connections: [] },
   { id: "ai-answers", label: "AI-answer visibility", x: 38, y: 41, kind: "keyword", hasPopup: false, connections: [] },
 
-  // Konekted cluster (top, right of centre)
   { id: "service-bidding", label: "Service bidding", x: 56, y: 12, kind: "keyword", hasPopup: false, connections: [] },
-  { id: "zimbabwe-marketplace", label: "Zimbabwe marketplace", x: 78, y: 12, kind: "keyword", hasPopup: false, connections: [] },
-  { id: "whatsapp-ordering", label: "WhatsApp ordering", x: 78, y: 24, kind: "keyword", hasPopup: false, connections: [] },
-  { id: "local-listings", label: "Local listings", x: 64, y: 34, kind: "keyword", hasPopup: false, connections: [] },
+  { id: "zimbabwe-marketplace", label: "Business directory", x: 78, y: 12, kind: "keyword", hasPopup: false, connections: [] },
+  { id: "whatsapp-ordering", label: "WhatsApp & USSD", x: 78, y: 24, kind: "keyword", hasPopup: false, connections: [] },
+  { id: "local-listings", label: "Deliveries & listings", x: 64, y: 34, kind: "keyword", hasPopup: false, connections: [] },
 
-  // Market Pulse cluster (right edge)
   { id: "verified-directory", label: "Verified directory", x: 84, y: 56, kind: "keyword", hasPopup: false, connections: [] },
   { id: "agent-discovery", label: "Agent discovery", x: 94, y: 44, kind: "keyword", hasPopup: false, connections: [] },
 
-  // NFTs cluster (bottom-right)
   { id: "opensea", label: "OpenSea", x: 88, y: 58, kind: "keyword", hasPopup: false, connections: [] },
   { id: "base-chain", label: "Base network", x: 92, y: 74, kind: "keyword", hasPopup: false, connections: [] },
   { id: "digital-collectibles", label: "Digital collectibles", x: 72, y: 78, kind: "keyword", hasPopup: false, connections: [] },
   { id: "agent-generated", label: "Agent-generated", x: 85, y: 82, kind: "keyword", hasPopup: false, connections: [] },
 
-  // Agent OS cluster (centre) — dedicated tentacles for native system control
   { id: "code-mode", label: "Code mode", x: 40, y: 62, kind: "keyword", hasPopup: false, connections: [] },
   { id: "cli-access", label: "CLI access", x: 62, y: 64, kind: "keyword", hasPopup: false, connections: [] },
   { id: "native-api", label: "Native API", x: 36, y: 50, kind: "keyword", hasPopup: false, connections: [] },
   { id: "system-control", label: "System-level control", x: 48, y: 44, kind: "keyword", hasPopup: false, connections: [] },
   { id: "open-source", label: "Open source", x: 68, y: 74, kind: "keyword", hasPopup: false, connections: [] },
 
-  // Marketplace cluster (bottom-right)
   { id: "signed-bundles", label: "Signed bundles", x: 88, y: 66, kind: "keyword", hasPopup: false, connections: [] },
 ];
-
-/* ── remaining tech keywords scattered across the field ────────────────── */
-/* These come from technologyHighlights and aren't tied to a specific       */
-/* product. They exist for keyword presence on the homepage.                */
 
 const usedKeywordIds = new Set(positionedKeywords.map((n) => n.id));
 const extraTechKeywords = technologyHighlights.filter(
   (kw) => !usedKeywordIds.has(kw.toLowerCase().replace(/[^a-z0-9]/g, "-")),
 );
 
-// Pseudo-random but deterministic positions for the extra keywords.
 function scatterPositions(count: number): { x: number; y: number }[] {
   const positions: { x: number; y: number }[] = [];
   let seed = 42;
@@ -439,12 +394,7 @@ const scatteredKeywords: ConstellationNode[] = extraTechKeywords.map((kw, i) => 
   connections: [],
 }));
 
-/* ── export ────────────────────────────────────────────────────────────── */
-
 export const primaryNodeIds = primaryNodes.map((n) => n.id);
-
-// Extra tech keywords must not reuse primary node ids or existing keyword ids,
-// otherwise they overwrite real product nodes in the id lookup map.
 const reservedKeywordIds = new Set<string>([...primaryNodeIds, ...positionedKeywords.map((n) => n.id)]);
 const dedupedScatteredKeywords = scatteredKeywords.filter((n) => !reservedKeywordIds.has(n.id));
 

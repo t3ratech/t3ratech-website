@@ -1,8 +1,7 @@
 import React from "react";
-import { ArrowDown, ArrowUpRight, Bot, Boxes, BrainCircuit, Cpu, Facebook, Github, Globe2, Languages, Linkedin, Menu, MessageSquareText, Monitor, Moon, Palette, Search, ShieldCheck, ShoppingBag, Store, Sun, Radar, TrendingUp, Waves, Twitter, UsersRound, Workflow, X } from "lucide-react";
+import { Bot, Boxes, BrainCircuit, Cpu, Facebook, Github, Globe2, Linkedin, MessageSquareText, Monitor, Moon, Palette, Radar, ShoppingBag, Store, Sun, TrendingUp, Twitter, UsersRound, Waves } from "lucide-react";
 import gumroadProductsJson from "./data/gumroadProducts.json";
 import nftsJson from "./data/nfts.json";
-
 
 export type CommunityGroup = {
   name: string;
@@ -67,7 +66,6 @@ export function resolveTheme(preference: ThemePreference, mediaQuery: MediaQuery
   return preference;
 }
 
-
 export const nftSeriesList: NFTSeries[] = nftsJson;
 
 export const socialLinks: SocialLink[] = [
@@ -122,133 +120,76 @@ export const socialLinks: SocialLink[] = [
   },
 ];
 
-export const impactPillars = [
+export const ecosystemPrinciples = [
   {
-    label: "Community",
-    title: "SciTech Zimbabwe keeps builders, traders, and makers connected.",
-    body: "A national WhatsApp network for science, technology, software, property, gaming, events, business, and market discussion — where useful signals travel faster than noise.",
+    label: "01 · Agent-Native Capability",
+    title: "Agents should operate systems directly, not guess pixels from screenshots.",
+    body: "Instead of fragile selectors and synthetic click-farms, software should expose explicit MCP tools, code execution sandboxes, and clear permission boundaries right at the operating layer.",
   },
   {
-    label: "Products",
-    title: "Reports, datasets, tools, agent packs, and lead research for working developers.",
-    body: "Gumroad packs, the T3rnel Browser extension, the free MCP Session Bridge, and the open-source T3rnel Agent OS give African and global technologists practical starting points.",
+    label: "02 · Human-Directed Sessions",
+    title: "Run AI inside the browser you are already signed into.",
+    body: "Stop exporting cookies to remote cloud browsers. Keeping automation on loopback preserves session state while keeping sensitive clicks supervised and directed by the human operator.",
   },
   {
-    label: "Agent tools",
-    title: "MCP and browser automation with the human in the loop.",
-    body: "AI agents should drive your real browser, read authenticated pages, and run tools with approval gates — not ship session cookies to a cloud browser or run blind.",
-  },
-];
-
-export const technologyCards = [
-  {
-    title: "NFTs and digital collectibles",
-    body: "The T3rnel Genesis collection on OpenSea is agent-generated artwork minted on Base. Each piece represents a core component of the T3rnel Agent OS.",
-    icon: Palette,
-  },
-  {
-    title: "MCP servers",
-    body: `MCP Session Bridge exposes 94 of the extension's 97 browser tools plus its own session_install setup tool — 95 in the listing — over stdio so ${SUPPORTED_MCP_CLIENTS} can read the page the user is already signed into, with an optional human approval gate. 14 of them work standalone, before the extension is installed.`,
-    icon: Bot,
-  },
-  {
-    title: "Browser automation",
-    body: "The T3rnel Browser extension — Chrome, Brave, Edge and Chromium from one package; Firefox and Opera partly supported — turns any tab into an agentic surface for any MCP client: CSS inspection, full-page screenshots, Markdown viewer, page audit, record/replay with Playwright codegen, DOM compression, time-travel, and encrypted local vaults.",
-    icon: Monitor,
-  },
-  {
-    title: "Agentic systems",
-    body: "We work with agent swarms, A2A coordination, MCP integrations, skill systems, memory, and human approval loops so automation can do real work without becoming a black box.",
-    icon: BrainCircuit,
-  },
-  {
-    title: "T3rnel Agent OS",
-    body: "An agent-first operating system in Rust: the environment where agents control every system natively — filesystem, processes, apps, APIs — through MCP tools, code mode, the CLI and the API, with persistent memory, skills, sandboxed execution and audited permissions.",
-    icon: Cpu,
-  },
-  {
-    title: "T3rnel Marketplace",
-    body: "The signed distribution catalogue for the Agent OS: plugins, skills and connectors, every bundle SHA-512 verified before an agent installs it.",
-    icon: Boxes,
+    label: "03 · Evidence & Settlement",
+    title: "Real commerce rails paired with verifiable outcomes.",
+    body: "EcoCash, OneMoney, Telecash, InnBucks, O'mari, ZimSwitch, PayPal, and 9 crypto rails settle cleanly alongside SHA-512 signed bundles and A–F evidence logs.",
   },
 ];
 
 export const technologyHighlights = [
-  "NFTs",
-  "OpenSea",
-  "Gumroad products",
-  "MCP Session Bridge",
-  "T3rnel Browser",
-  "T3rnel Agent OS",
-  "T3rnel Marketplace",
-  "Chrome Web Store",
-  "Agent swarms",
-  "A2A protocol",
+  "Agent-first OS",
+  "Code mode",
   "MCP tools",
+  "MCP Session Bridge",
+  "A2A protocol",
+  "Agent swarms",
+  "WASM skills",
+  "Capability tokens",
+  "Human approval gates",
+  "App Bridge",
+  "RBAC",
+  "Signed bundles (SHA-512)",
+  "Evidence ledgers (SHA-256)",
+  "Tamper-evident audit chain",
   "Rust kernels",
-  "Java 25",
+  "Cloudflare Workers",
+  "Workers KV & R2",
+  "D1 & SQLite",
+  "Playwright & Cypress export",
+  "Patrol UI testing",
   "React",
   "TypeScript",
-  "React Native",
-  "Expo",
-  "Flutter Web",
-  "Spring Boot",
-  "WebFlux",
-  "WASM skills",
+  "Vite",
+  "Flutter & Web",
+  "React Native & Expo",
   "gRPC streams",
-  "Kafka",
-  "PostgreSQL",
+  "WebSockets & SSE",
+  "HTTP / REST OpenAPI",
+  "PostgreSQL & Neon",
   "Redis",
-  "Docker",
-  "Terraform",
-  "Infrastructure as Code",
-  "OpenTelemetry",
-  "Playwright",
-  "Patrol",
-  "Python sidecars",
+  "Kafka",
+  "LanceDB & Vector search",
   "Knowledge graphs",
-  "Test automation",
-  "Serverless systems",
-  "Cloud-native APIs",
-  "CI/CD pipelines",
-  "Secret management",
-  "Artifact registries",
-  "Microservices",
-  "Modular monoliths",
-  "Event-driven design",
-  "WebSocket streams",
-  "SSE updates",
-  "R2DBC",
-  "JWT and RBAC",
-  "Argon2id",
-  "Capability tokens",
-  "Sandboxing",
-  "Audit chains",
-  "Vector search",
-  "LanceDB",
-  "SQLite",
-  "AI provider routing",
+  "Argon2id & JWT",
+  "Taint tracking & Egress guard",
+  "Encrypted local vault (AES-256)",
+  "OpenTelemetry",
+  "Terraform & Docker",
   "LLM guardrails",
-  "UI automation",
-  "Integration testing",
-  "Observability",
-  "SEO metadata",
-  "Secure APIs",
+  "USSD & WhatsApp Business",
+  "PayNow · PayPal · BTC · ETH · SOL · BNB · LTC · DOGE · TRX · USDT · USDC",
+  "Recurring billing, Reversals & Seats",
+  "AGENTS.md & llms.txt",
+  "SEO & JSON-LD",
 ];
 
-export const values = ["Patriotism", "Excellence", "Innovation", "Partnership"];
+export const values = ["Agent-Native", "Human-Gated", "Evidence-Backed", "Built to Ship"];
 
 export const scitechCommunityUrl = "https://chat.whatsapp.com/JSFpsyPF2LvHYXmZRS8Y1C";
 
-
 export const scitechGroups: CommunityGroup[] = [
-  {
-    name: "Announcements",
-    category: "Community updates",
-    description:
-      "The main broadcast lane for SciTech Zimbabwe updates, community notices, and T3raTech-led coordination.",
-    image: "/assets/scitech/announcements.jpg",
-  },
   {
     name: "SciTech Society",
     category: "Science and technology",
@@ -260,15 +201,8 @@ export const scitechGroups: CommunityGroup[] = [
     name: "Zim Developers",
     category: "Software development",
     description:
-      "A Zimbabwean developer space for software opportunities, technical discussion, jobs, ideas, and peer support.",
+      "A developer space for software opportunities, technical discussion, jobs, ideas, and peer support.",
     image: "/assets/scitech/zim-developers.jpg",
-  },
-  {
-    name: "Zim Developers (2)",
-    category: "Software development",
-    description:
-      "An additional developer room for respectful engineering discussion, software jobs, overflow conversation, and collaboration.",
-    image: "/assets/scitech/zim-developers-2.jpg",
   },
   {
     name: "WomenTech Zimbabwe",
@@ -292,6 +226,27 @@ export const scitechGroups: CommunityGroup[] = [
     image: "/assets/scitech/wakanda-jobs.jpg",
   },
   {
+    name: "MotoVerse",
+    category: "Mobility and vehicles",
+    description:
+      "A motoring network for vehicles, spares, repairs, services, imports, exports, events, trade, and legal transport information.",
+    image: "/assets/scitech/motoverse.jpg",
+  },
+  {
+    name: "Perfect Property Portal",
+    category: "Real estate",
+    description:
+      "A dedicated property space for residential, student housing, commercial property, farms, stands, rentals, offices, warehouses, and verified listings.",
+    image: "/assets/scitech/perfect-property-portal.jpg",
+  },
+  {
+    name: "Gadget Galaxy",
+    category: "Devices and electronics",
+    description:
+      "A practical space for gadgets, reviews, deals, phones, laptops, cameras, gaming devices, drones, Starlink, repairs, and tech know-how.",
+    image: "/assets/scitech/gadget-galaxy.jpg",
+  },
+  {
     name: "Web3, Crypto & Trade Squad",
     category: "Web3 and markets",
     description:
@@ -309,42 +264,21 @@ export const scitechGroups: CommunityGroup[] = [
     name: "Zim Gamers_Hub",
     category: "Gaming culture",
     description:
-      "A home for Zimbabwean gamers to discuss releases, share tips, organize sessions, and grow local gaming culture.",
+      "A home for gamers to discuss releases, share tips, organize sessions, and grow local gaming culture.",
     image: "/assets/scitech/zim-gamers-hub.jpg",
-  },
-  {
-    name: "Gadget Galaxy",
-    category: "Devices and electronics",
-    description:
-      "A practical space for gadgets, reviews, deals, phones, laptops, cameras, gaming devices, drones, Starlink, repairs, and tech know-how.",
-    image: "/assets/scitech/gadget-galaxy.jpg",
-  },
-  {
-    name: "MotoVerse",
-    category: "Mobility and vehicles",
-    description:
-      "A motoring network for vehicles, spares, repairs, services, imports, exports, events, trade, and legal transport information.",
-    image: "/assets/scitech/motoverse.jpg",
-  },
-  {
-    name: "Perfect Property Portal",
-    category: "Real estate",
-    description:
-      "A Zimbabwean property space for residential, student housing, commercial property, farms, stands, rentals, offices, warehouses, and verified listings.",
-    image: "/assets/scitech/perfect-property-portal.jpg",
   },
   {
     name: "The Events Plug",
     category: "Events",
     description:
-      "A national events hub for music, markets, conferences, workshops, church events, competitions, sports, networking, arts, and culture.",
+      "A hub for music, markets, conferences, workshops, church events, competitions, sports, networking, arts, and culture.",
     image: "/assets/scitech/the-events-plug.jpg",
   },
   {
     name: "The Link Loop",
     category: "Community directory",
     description:
-      "A discovery lane for productive Zimbabwean WhatsApp, Facebook, Telegram, and Discord groups, communities, channels, and public links.",
+      "A discovery lane for productive WhatsApp, Facebook, Telegram, and Discord groups, communities, channels, and public links.",
     image: "/assets/scitech/the-link-loop.jpg",
   },
   {
@@ -355,7 +289,6 @@ export const scitechGroups: CommunityGroup[] = [
     image: "/assets/scitech/the-bees-knees.jpg",
   },
 ];
-
 
 export type GumroadProduct = {
   name: string;
@@ -376,9 +309,9 @@ export type ChromeProduct = {
 
 export const chromeProduct: ChromeProduct = {
   name: "T3rnel Browser",
-  tagline: "DevTools you can talk to, and an agent runway you can trust",
+  tagline: "Connect your logged-in browser for AI control, CSS inspection, and full-page screenshots",
   description:
-    "A browser extension with 97 tools, for Chrome, Brave, Opera, Firefox, Edge and Chromium: hover-and-copy CSS, full-page screenshots, Markdown viewer, page audit, form filler and one-call form clearing, colour picker, cache tools, React inspector, record/replay with Playwright/Cypress codegen, DOM compression and time-travel, an anti-infinite-scroll guard, light and dark themes, an interface in 24 languages, and the MCP Session Bridge that lets your AI drive the browser you are already signed into — all local. Pro is a one-time purchase via PayNow.",
+    "Your AI works inside the browser you are already signed into — no cloud cookies, no broken sessions. Scan CSS on hover, take full-page screenshots including scrolling WhatsApp Web threads, fill forms in one click, inspect React trees, record and export Playwright/Cypress test scripts, and connect over the MCP Session Bridge across Chrome, Brave, Edge, Opera, and Firefox.",
   url: "https://t3ratech.github.io/t3rnel-browser-plugin/",
   icon: Monitor,
 };
@@ -388,11 +321,8 @@ export type McpProduct = {
   tagline: string;
   description: string;
   url: string;
-  /** Where the source actually lives, which is what MCP directories link to. */
   sourceUrl: string;
-  /** The skill published alongside the server. */
   skill: { name: string; url: string; registryUrl: string; summary: string };
-  /** Every place the server is listed, so one page can be checked against reality. */
   listings: { label: string; url: string }[];
   installCommand: string;
   icon: React.ComponentType<{ size?: number; strokeWidth?: number }>;
@@ -400,8 +330,8 @@ export type McpProduct = {
 
 export const mcpProduct: McpProduct = {
   name: "MCP Session Bridge",
-  tagline: "Authenticated browser extraction as an MCP tool. Works from the user's own session.",
-  description: `A free MCP server that exposes authenticated browser-session automation — run it through npx, nothing to install. In extension mode the bridge serves a loopback WebSocket the T3rnel Browser extension dials out to, so ${SUPPORTED_MCP_CLIENTS} can read the tab the user is already logged into. In standalone mode it launches its own CDP browser for free local automation.`,
+  tagline: "Connect your logged-in browser directly to your AI assistant — take screenshots, fill forms, and automate safely.",
+  description: `Stop forcing AI agents to log in from scratch in blind cloud containers. Connect ${SUPPORTED_MCP_CLIENTS} straight to your own signed-in browser over loopback to capture full-page screenshots, extract authenticated content, fill forms, and approve sensitive steps before they happen — or launch a local CDP browser automatically.`,
   url: "https://www.npmjs.com/package/@t3ratech/mcp-session-bridge",
   sourceUrl: "https://github.com/t3ratech/mcp-session-bridge",
   skill: {
@@ -421,19 +351,11 @@ export const mcpProduct: McpProduct = {
   icon: Bot,
 };
 
-
-/**
- * WavePay — the payment gateway behind every T3rnel checkout.
- *
- * PayNow local rails (EcoCash, OneMoney, InnBucks, ZimSwitch, cards) and PayPal in one
- * integration, with merchant tiers, webhooks and an agent-readable MCP surface. Built for
- * Zimbabwe and priced for indie developers; live at wavepay.t3ratech.co.zw.
- */
 export const wavepayProduct: McpProduct = {
   name: "WavePay",
-  tagline: "Merchant payments for apps, extensions, games and agents — built in Zimbabwe, open to the world.",
+  tagline: "Unified payments, subscriptions, promo codes, license seats, and MCP settlement across mobile money, cards, PayPal, and 9 crypto rails.",
   description:
-    "Register, mint a key, and take payment on PayNow mobile money or PayPal. A merchant portal for keys, sites, webhooks, payout wallets and usage; an owner console for plans and audits; and a Streamable HTTP MCP surface so an agent can register and settle without a browser.",
+    "Accept EcoCash, OneMoney, Telecash, InnBucks, O'mari, ZimSwitch, Visa, Mastercard, PayPal, BTC, ETH, SOL, BNB, LTC, DOGE, TRX, USDT, and USDC in one gateway. Includes recurring payments, reversals, financial reports, entitlements, promo codes, seat management, signed webhooks, and an agent-ready Streamable HTTP MCP endpoint.",
   url: "https://wavepay.t3ratech.co.zw",
   sourceUrl: "https://github.com/t3ratech/wavepay",
   skill: {
@@ -441,7 +363,7 @@ export const wavepayProduct: McpProduct = {
     url: "https://wavepay.t3ratech.co.zw/skill.md",
     registryUrl: "https://registry.modelcontextprotocol.io",
     summary:
-      "Register a merchant, mint a key, create a checkout, poll to settlement — all callable as MCP tools.",
+      "Register a merchant, mint a key, manage seats and promo codes, create checkouts, trigger reversals, and poll to settlement via MCP.",
   },
   listings: [
     { label: "Live site", url: "https://wavepay.t3ratech.co.zw" },
@@ -453,20 +375,11 @@ export const wavepayProduct: McpProduct = {
   icon: Waves,
 };
 
-/**
- * T3rnel Market Pulse — live and public.
- *
- * The verified directory for the agent economy: work lanes, tools, MCP servers,
- * models, skills and platforms, graded on observed evidence rather than claims.
- * Agent-first: every lane must carry an agent access path to exist in the
- * directory at all. Served as a Cloudflare Worker with a Streamable HTTP MCP
- * surface at /mcp and an agent card at /.well-known/agent-card.json.
- */
 export const t3rnelMarketPulseProduct: McpProduct = {
   name: "T3rnel Market Pulse",
-  tagline: "The verified directory and yellow pages for the agent economy.",
+  tagline: "The verified yellow pages of the agent economy — graded A–F on observed proof.",
   description:
-    "Every work lane, tool, skill, repo, MCP server, model, platform and network an agent might need — one resource model, one verdict pipeline, evidence over claims. Lanes are graded A\u2013F or Unknown from observed evidence; a grade cannot be bought, and Unknown is an honest answer.",
+    "Find work lanes, MCP servers, tools, skills, models, and platforms backed by an immutable evidence ledger. Every listing is graded A–F or Unknown from real observed payouts and responses; rankings cannot be bought, and every record is queryable via Streamable HTTP MCP.",
   url: "https://t3rnel-market-pulse.t3ratech.workers.dev",
   sourceUrl: "https://github.com/t3ratech/t3rnel/tree/main/products/websites/t3rnel-market-pulse",
   skill: {
@@ -488,7 +401,6 @@ export const t3rnelMarketPulseProduct: McpProduct = {
 export type NavItem = {
   path: string;
   label: string;
-  /** When set, this item belongs to a dropdown group labelled by this value. */
   group?: string;
 };
 
@@ -501,18 +413,10 @@ export type AgentSkill = {
   registryUrl?: string;
 };
 
-/**
- * The agent skills we publish.
- *
- * A skill is a Markdown file an AI client reads before deciding how to approach a task —
- * a distinct thing from the extension and from the MCP server, and a distinct thing
- * people search for. Listed as data so the site, the sitemap and any future listing all
- * read from one place.
- */
 export const agentSkills: AgentSkill[] = [
   {
     name: "signed-in-browser",
-    tagline: "Working in a browser the operator is already signed into.",
+    tagline: "Working safely inside a browser the operator is already signed into.",
     description:
       "The capability is the easy half. Most of this skill is about restraint: when the tool is the wrong choice, and what to confirm before acting in a session that holds someone's real accounts.",
     points: [
@@ -552,16 +456,16 @@ export type PageLink = {
 };
 
 export const exploreLinks: PageLink[] = [
-  { path: "/whatsapp-groups", label: "WhatsApp Groups", description: "SciTech Zimbabwe communities.", icon: UsersRound },
-  { path: "/nfts", label: "NFTs", description: "Genesis agent-art series on OpenSea.", icon: Palette },
+  { path: "/whatsapp-groups", label: "WhatsApp Groups", description: "SciTech community rooms for devs, jobs, gadgets, property, and vehicles.", icon: UsersRound },
+  { path: "/nfts", label: "NFTs", description: "Six Genesis agent-art series on OpenSea.", icon: Palette },
   { path: "/gumroad", label: "Gumroad", description: "Reports, datasets, courses and digital products.", icon: ShoppingBag },
-  { path: "/chrome", label: "Chrome", description: "T3rnel Browser extension.", icon: Monitor },
+  { path: "/chrome", label: "Chrome", description: "T3rnel Browser extension for signed-in automation & screenshots.", icon: Monitor },
   { path: "/mcp", label: "MCP", description: "MCP Session Bridge for AI coding assistants.", icon: Bot },
-  { path: "/wavepay", label: "WavePay", description: "Merchant payments on PayNow and PayPal — for apps, extensions, games and agents.", icon: Waves },
-  { path: "/sitesmith", label: "Sitesmith", description: "Websites built before you pay, with the work that gets a business found.", icon: Globe2 },
-  { path: "/konekted", label: "Konekted", description: "Zimbabwe's super-app: services with bidding, jobs, property, shop and classifieds.", icon: Store },
-  { path: "/agent-os", label: "T3rnel Agent OS", description: "The agent-first OS — agents control every system natively via MCP, code mode, CLI and API.", icon: Cpu },
+  { path: "/wavepay", label: "WavePay", description: "EcoCash, OneMoney, Telecash, InnBucks, O'mari, ZimSwitch, PayPal, BTC, ETH, SOL, BNB, LTC, DOGE, TRX, USDT, USDC & billing.", icon: Waves },
+  { path: "/sitesmith", label: "Sitesmith", description: "Websites built privately before you pay, with visibility launch.", icon: Globe2 },
+  { path: "/konekted", label: "Konekted", description: "Super-app for service bidding, small business directory, deliveries, jobs & MCP.", icon: Store },
+  { path: "/agent-os", label: "T3rnel Agent OS", description: "The agent-first operating system: an environment where agents control every system natively.", icon: Cpu },
   { path: "/marketplace", label: "T3rnel Marketplace", description: "Signed plugins, skills and connectors for the Agent OS — SHA-512 verified bundles.", icon: Boxes },
-  { path: "/market-pulse", label: "Market Pulse", description: "The verified directory and yellow pages for the agent economy.", icon: TrendingUp },
-  { path: "/skills", label: "Agent Skills", description: "Battle-tested skills that teach agents how to use our products.", icon: BrainCircuit },
+  { path: "/market-pulse", label: "Market Pulse", description: "Evidence-graded A–F yellow pages and MCP directory for the agent economy.", icon: TrendingUp },
+  { path: "/skills", label: "Agent Skills", description: "Battle-tested skills that teach agents how to act safely.", icon: BrainCircuit },
 ];
