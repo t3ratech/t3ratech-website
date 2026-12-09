@@ -78,8 +78,8 @@ export function Privacy() {
           public content such as keyword search results and trending topics used to suggest and draft
           relevant posts and replies. We use this data only to provide the social features you enable:
           publishing scheduled posts, replying to comments, managing your content calendar, measuring
-          engagement, and drafting suggestions. Draft text may be processed by the AI providers that
-          power the Services (for example Groq and the model gateways we route through). We never sell
+          engagement, and drafting suggestions. Draft text may be processed by the AI services that
+          power the Services. We never sell
           this data, and we delete it when you disconnect an account or delete your data as described
           below.
         </p>
