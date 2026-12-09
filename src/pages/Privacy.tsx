@@ -47,8 +47,22 @@ export function Privacy() {
             If you choose &quot;Sign in with Facebook&quot; or &quot;Sign in with X&quot;, we use Facebook Login or
             X OAuth 2.0 only to authenticate you. We request the minimum scopes needed (for example your
             public profile and, where permitted, your email address). We do not post to your social accounts
-            on your behalf unless you explicitly choose a share action, and share links you generate are plain
-            URLs you send yourself.
+            on your behalf unless you explicitly choose a share action or connect an account as described
+            below, and share links you generate are plain URLs you send yourself.
+          </p>
+
+          <h3>Connected social accounts</h3>
+          <p className="chrome-description">
+            T3rnel Social lets you connect your Threads, Instagram and Facebook Pages accounts through
+            Facebook Login for Business. With your authorization we access your profile, your posts and
+            their comments and replies, engagement analytics (insights), and — where the platform permits —
+            public content such as keyword search results and trending topics used to suggest and draft
+            relevant posts and replies. We use this data only to provide the social features you enable:
+            publishing scheduled posts, replying to comments, managing your content calendar, measuring
+            engagement, and drafting suggestions. Draft text may be processed by the AI providers that
+            power the Services (for example Groq and the model gateways we route through). We never sell
+            this data, and we delete it when you disconnect an account or delete your data as described
+            below.
           </p>
 
           <h3>Cookies and analytics</h3>
