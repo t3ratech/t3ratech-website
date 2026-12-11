@@ -15,7 +15,7 @@ import type { RobotTarget } from "./RobotSentinel";
 const PRIMARY_DISPLAY_POSITIONS: Record<string, { x: number; y: number }> = {
   "t3rnel-browser": { x: 20, y: 13 },
   "mcp-bridge": { x: 50, y: 24 },
-  konekted: { x: 78, y: 13 },
+  batika: { x: 78, y: 13 },
   sitesmith: { x: 18, y: 40 },
   "agent-os": { x: 50, y: 45 },
   wavepay: { x: 82, y: 37 },

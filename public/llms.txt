@@ -6,7 +6,7 @@
 > T3rnel Browser (signed-in browser automation, CSS scan, full-page & WhatsApp screenshots, form filler, test export),
 > MCP Session Bridge (`npx -y @t3ratech/mcp-session-bridge`),
 > WavePay (EcoCash, OneMoney, Telecash, InnBucks, O'mari, ZimSwitch, Visa, Mastercard, PayPal, BTC, ETH, SOL, BNB, LTC, DOGE, TRX, USDT, USDC + recurring payments, reversals, reports, entitlements, promo codes & seats via MCP),
-> Konekted (service bidding, small business directory, deliveries & MCP),
+> Batika (service bidding, small business directory, deliveries, jobs & MCP),
 > Market Pulse (evidence-graded A–F agent work index & MCP),
 > T3rnel Marketplace (SHA-512 signed bundles for Agent OS),
 > Sitesmith (preview-first websites with AI-answer visibility),
@@ -18,7 +18,7 @@
 - [T3rnel Browser](https://t3ratech.co.zw/extensions): signed-in browser control, CSS scan, full-page WhatsApp screenshots & Playwright/Cypress test export
 - [MCP Session Bridge](https://t3ratech.co.zw/mcp): npx install, connect any MCP client to your live browser
 - [Sitesmith](https://t3ratech.co.zw/sitesmith): websites built before you pay, plus listings and AI visibility; full site at https://sitesmith.t3ratech.co.zw
-- [Konekted](https://t3ratech.co.zw/konekted): service bidding, small business directory, deliveries, jobs & MCP; full site at https://konekted.t3ratech.co.zw
+- [Batika](https://t3ratech.co.zw/batika): service bidding, small business directory, deliveries, jobs & MCP; full site at https://batika.t3ratech.co.zw
 - [T3rnel Agent OS](https://t3ratech.co.zw/agent-os): agent-first OS — native control via MCP, code mode, CLI & API; open-source (GPL-3.0) Rust; source at https://github.com/t3ratech/t3rnel
 - [T3rnel Marketplace](https://t3ratech.co.zw/marketplace): signed plugins, skills and connectors for the Agent OS; catalogue at https://marketplace.t3ratech.co.zw
 - [WavePay](https://t3ratech.co.zw/wavepay): PayNow, PayPal & 9 crypto rails, billing, seats & MCP

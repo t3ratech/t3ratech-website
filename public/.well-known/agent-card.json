@@ -1,12 +1,13 @@
 {
   "name": "Teratech Solutions",
-  "description": "AI-first software company building the T3rnel stack — Native control for agents. Clarity for humans. Includes T3rnel Agent OS (native control via MCP, code mode, CLI, API), T3rnel Browser, MCP Session Bridge, WavePay (EcoCash, OneMoney, Telecash, InnBucks, O'mari, ZimSwitch, Visa, Mastercard, PayPal, BTC, ETH, SOL, BNB, LTC, DOGE, TRX, USDT, USDC + billing/seats), Konekted MCP, Market Pulse, Sitesmith, and T3rnel Marketplace.",
+  "description": "AI-first software company building the T3rnel stack — Native control for agents. Clarity for humans. Includes T3rnel Agent OS (native control via MCP, code mode, CLI, API), T3rnel Browser, MCP Session Bridge, WavePay (EcoCash, OneMoney, Telecash, InnBucks, O'mari, ZimSwitch, Visa, Mastercard, PayPal, BTC, ETH, SOL, BNB, LTC, DOGE, TRX, USDT, USDC + billing/seats), Batika MCP, Market Pulse, Sitesmith, and T3rnel Marketplace.",
   "version": "1.0.0",
   "homepage": "https://t3ratech.co.zw/",
   "documentation": "https://t3ratech.co.zw/AGENTS.md",
   "capabilities": ["product-directory", "company-information"],
   "providers": {
     "products": {
+      "batika": "https://batika.t3ratech.co.zw/.well-known/mcp.json",
       "market_pulse": "https://market-pulse.t3ratech.co.zw/.well-known/mcp-server-card.json",
       "wavepay": "https://wavepay.t3ratech.co.zw/.well-known/mcp-server-card.json",
       "browser": "https://browser.t3ratech.co.zw/.well-known/mcp-server-card.json"

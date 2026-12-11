@@ -38,7 +38,7 @@ const productIcons: Record<string, LucideIcon> = {
   "/market-pulse": TrendingUp,
   "/wavepay": Waves,
   "/sitesmith": Globe2,
-  "/konekted": Store,
+  "/batika": Store,
   "/agent-os": Cpu,
   "/marketplace": Boxes,
 };
@@ -371,7 +371,7 @@ export function Layout() {
               <Link to="/market-pulse">Market Pulse</Link>
               <Link to="/wavepay">WavePay</Link>
               <Link to="/sitesmith">Sitesmith</Link>
-              <Link to="/konekted">Konekted</Link>
+              <Link to="/batika">Batika</Link>
             </div>
 
             <div className="footer-col">

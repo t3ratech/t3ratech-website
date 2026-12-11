@@ -1,8 +1,8 @@
 {
   "/": {
     "title": "Teratech Solutions | AI-First Software Company",
-    "description": "Native control for agents. Clarity for humans. Teratech Solutions builds safe, agent-native systems directed by humans: T3rnel Agent OS, T3rnel Browser, MCP Session Bridge, WavePay, Konekted super-app & MCP, Market Pulse, Sitesmith, and T3rnel Marketplace.",
-    "keywords": "Teratech Solutions, T3raTech, AI-first software company, T3rnel Agent OS, T3rnel Browser, MCP Session Bridge, WavePay, Market Pulse, Konekted, Sitesmith, T3rnel Marketplace, Code mode"
+    "description": "Native control for agents. Clarity for humans. Teratech Solutions builds safe, agent-native systems directed by humans: T3rnel Agent OS, T3rnel Browser, MCP Session Bridge, WavePay, Batika super-app & MCP, Market Pulse, Sitesmith, and T3rnel Marketplace.",
+    "keywords": "Teratech Solutions, T3raTech, AI-first software company, T3rnel Agent OS, T3rnel Browser, MCP Session Bridge, WavePay, Market Pulse, Batika, Sitesmith, T3rnel Marketplace, Code mode"
   },
   "/extensions": {
     "title": "T3rnel Browser Extension | Signed-In AI Control & Screenshots",
@@ -49,10 +49,10 @@
     "description": "T3rnel Sitesmith builds a business's new website privately from its own facts first. Live in 3 working days with search visibility and AI assistant indexing.",
     "keywords": "website design, small business website, local SEO, AI search visibility, Sitesmith, Teratech Solutions"
   },
-  "/konekted": {
-    "title": "Konekted | Service Bidding, Directory, Deliveries & MCP — Teratech Solutions",
-    "description": "Konekted connects customers, providers, and AI agents: bid for services, search small business directories, arrange deliveries, and browse jobs, property, and vehicles across web, apps, WhatsApp, USSD, and MCP.",
-    "keywords": "Konekted, service bidding, business directory, deliveries, MCP marketplace, jobs, classifieds, Teratech Solutions"
+  "/batika": {
+    "title": "Batika | Service Bidding, Directory, Deliveries & MCP — Teratech Solutions",
+    "description": "Batika connects customers, providers, and AI agents: bid for services, search small business directories, arrange deliveries, and browse jobs, property, and vehicles across web, Flutter apps, WhatsApp Cloud API, and MCP.",
+    "keywords": "Batika, service bidding, business directory, deliveries, MCP marketplace, jobs, classifieds, Teratech Solutions"
   },
   "/privacy": {
     "title": "Privacy Policy | Teratech Solutions",
@@ -61,8 +61,8 @@
   },
   "/terms": {
     "title": "Terms of Service | Teratech Solutions",
-    "description": "Terms governing use of the t3ratech.co.zw website and T3rnel products including Konekted, WavePay, Market Pulse and T3rnel Agent OS.",
-    "keywords": "terms of service, Teratech Solutions, Konekted, WavePay"
+    "description": "Terms governing use of the t3ratech.co.zw website and T3rnel products including Batika, WavePay, Market Pulse and T3rnel Agent OS.",
+    "keywords": "terms of service, Teratech Solutions, Batika, WavePay"
   },
   "/agent-os": {
     "title": "T3rnel Agent OS | The Agent-First Operating System — Teratech Solutions",

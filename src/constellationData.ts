@@ -48,7 +48,7 @@ export const NODE_COLORS = {
   wavepay: "#2dd4bf",
   marketPulse: "#f5a623",
   sitesmith: "#ec6aa6",
-  konekted: "#7bd88f",
+  batika: "#7bd88f",
   agentOs: "#f97316",
   marketplace: "#38bdf8",
 } as const;
@@ -227,20 +227,20 @@ const primaryNodes: ConstellationNode[] = [
     ],
   },
   {
-    id: "konekted",
-    label: "Konekted",
+    id: "batika",
+    label: "Batika",
     x: 66,
     y: 20,
     kind: "product",
-    color: NODE_COLORS.konekted,
+    color: NODE_COLORS.batika,
     hasPopup: true,
     popup: {
-      title: "Konekted",
+      title: "Batika",
       tagline: "Service bidding, small business directory, deliveries, jobs, and MCP access.",
       description:
-        "Compare service provider bids, discover verified small businesses, dispatch deliveries, and browse jobs, property, vehicles, and shop listings across web, Flutter apps, WhatsApp, USSD, and MCP.",
-      link: { label: "Product page", url: "/konekted" },
-      links: [{ label: "Public site", url: "https://konekted.t3ratech.co.zw" }],
+        "Compare service provider bids, discover verified small businesses, dispatch deliveries, and browse jobs, property, vehicles, and shop listings across web, Flutter apps, WhatsApp Cloud API, and MCP.",
+      link: { label: "Product page", url: "/batika" },
+      links: [{ label: "Public site", url: "https://batika.t3ratech.co.zw" }],
     },
     connections: ["service-bidding", "zimbabwe-marketplace", "whatsapp-ordering", "local-listings", "wavepay", "mcp-bridge"],
   },
@@ -342,7 +342,7 @@ const positionedKeywords: ConstellationNode[] = [
 
   { id: "service-bidding", label: "Service bidding", x: 56, y: 12, kind: "keyword", hasPopup: false, connections: [] },
   { id: "zimbabwe-marketplace", label: "Business directory", x: 78, y: 12, kind: "keyword", hasPopup: false, connections: [] },
-  { id: "whatsapp-ordering", label: "WhatsApp & USSD", x: 78, y: 24, kind: "keyword", hasPopup: false, connections: [] },
+  { id: "whatsapp-ordering", label: "WhatsApp Cloud API", x: 78, y: 24, kind: "keyword", hasPopup: false, connections: [] },
   { id: "local-listings", label: "Deliveries & listings", x: 64, y: 34, kind: "keyword", hasPopup: false, connections: [] },
 
   { id: "verified-directory", label: "Verified directory", x: 84, y: 56, kind: "keyword", hasPopup: false, connections: [] },

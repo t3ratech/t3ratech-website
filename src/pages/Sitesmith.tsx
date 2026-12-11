@@ -26,12 +26,16 @@ export function Sitesmith() {
             <strong>Private, before deposit</strong>
           </div>
           <div className="spec-stat-row">
-            <span>US & UK</span>
-            <strong>From $990</strong>
+            <span>Global Pricing</span>
+            <strong>$70 · $120 · $180 USD</strong>
+          </div>
+          <div className="spec-stat-row">
+            <span>Deposit</span>
+            <strong>$50 after preview</strong>
           </div>
           <div className="spec-stat-row">
             <span>Checkout</span>
-            <strong>PayPal · USDT · PayNow</strong>
+            <strong>PayNow · PayPal · USDT</strong>
           </div>
         </div>
       }
@@ -52,15 +56,40 @@ export function Sitesmith() {
       </div>
 
       <div className="spec-section">
-        <h3>Options</h3>
+        <h3>Options &amp; Pricing</h3>
+        <p className="chrome-description">
+          One unified price list in US dollars, wherever you are. Every option starts with a $50
+          deposit once you approve your preview (with the balance due when your site goes live) and
+          includes the Visibility Launch.
+        </p>
         <ul className="chrome-feature-list">
-          <li><Check size={17} strokeWidth={2.2} /> <strong>Essential</strong>: a professional site we keep up to date.</li>
-          <li><Check size={17} strokeWidth={2.2} /> <strong>Self-Managed</strong>: the owner&apos;s team updates pages, people, news and photos.</li>
-          <li><Check size={17} strokeWidth={2.2} /> <strong>Signature</strong>: the cinematic design, with photos and video the team manages.</li>
+          <li>
+            <Check size={17} strokeWidth={2.2} />{" "}
+            <span>
+              <strong>Essential — $70 once, then $20/year</strong> for your address and hosting: a
+              polished, professional site we keep up to date for you (2 changes a month included).
+            </span>
+          </li>
+          <li>
+            <Check size={17} strokeWidth={2.2} />{" "}
+            <span>
+              <strong>Self-Managed — $120 once, then $25/year</strong> for your address and hosting:
+              your team updates pages, people, news and photos from any phone or computer.
+            </span>
+          </li>
+          <li>
+            <Check size={17} strokeWidth={2.2} />{" "}
+            <span>
+              <strong>Signature — $180 once, then $30/year</strong> for your address and hosting:
+              the cinematic scroll-driven design with photos and video clips managed by your team.
+            </span>
+          </li>
         </ul>
         <p className="chrome-description">
-          US and UK prices start at $990; Zimbabwe has its own list. Payment by PayPal, USDT on BNB
-          Smart Chain, or PayNow in Zimbabwe, always through WavePay.
+          Optional <strong>Stay Visible</strong> add-on: $15 a month (8 posts drafted and scheduled
+          for approval, directory upkeep, and a monthly report; cancel with 30 days&apos; notice).
+          Payment by PayNow (EcoCash, OneMoney, InnBucks, ZimSwitch, cards) in Zimbabwe, PayPal,
+          or USDT on BNB Smart Chain anywhere, always through WavePay.
         </p>
       </div>
 

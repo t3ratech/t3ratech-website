@@ -39,8 +39,8 @@ const prismModules = [
     quip: "EcoCash, Telecash, OneMoney, InnBucks, O'mari, ZimSwitch, PayPal, BTC, ETH, SOL, BNB, LTC, DOGE, TRX, USDT & USDC.",
   },
   {
-    name: "Konekted",
-    path: "/konekted",
+    name: "Batika",
+    path: "/batika",
     color: "#7bd88f",
     role: "Services & MCP",
     quip: "Compare service bids, search local businesses, dispatch deliveries & MCP.",

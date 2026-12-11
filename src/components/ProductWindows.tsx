@@ -69,7 +69,7 @@ const wavepayTabs = [
   },
 ] as const;
 
-const konektedTabs = [
+const batikaTabs = [
   {
     id: "services",
     label: "Bid & Local Directory",
@@ -77,27 +77,27 @@ const konektedTabs = [
       "Post a job or service request once, compare bids from vetted providers, and discover verified small businesses nearby.",
     points: [
       "Request services and compare transparent provider bids side-by-side",
-      "Searchable small business directory organized by category & suburb",
+      "Searchable small business directory organized by category & location",
     ],
   },
   {
     id: "commerce",
     label: "Deliveries & Listings",
     summary:
-      "Coordinate deliveries, jobs, property, vehicles, gadgets, shop storefronts, and classifieds in one super-app.",
+      "Coordinate parcel deliveries, jobs (with Verity CV match), property bookings, vehicles, shop storefronts, and classifieds in one super-app.",
     points: [
-      "On-demand courier deliveries linked straight to shop & marketplace orders",
-      "Jobs, vehicles, real estate, classifieds & local commerce in one feed",
+      "Parcel deliveries and direct chat linked to shop & marketplace workflows",
+      "Jobs, vehicles, real estate bookings, events, classifieds & local commerce",
     ],
   },
   {
     id: "channels",
-    label: "Web, USSD & MCP",
+    label: "Web, Flutter & MCP",
     summary:
-      "Reaches people where they already are—whether through Flutter mobile apps, WhatsApp, zero-data USSD, or AI agents.",
+      "Reaches people and agents natively — across Flutter consumer & provider apps, public web, official WhatsApp Cloud API, and MCP.",
     points: [
-      "Public web storefront, Flutter apps, WhatsApp Business & USSD parity",
-      "Exposed over MCP so AI assistants can search listings and place bids",
+      "Public web storefront, Flutter apps, direct chat & WhatsApp Cloud API",
+      "Streamable HTTP /mcp endpoint and agentCapable service provider bidding",
     ],
   },
 ] as const;
@@ -197,14 +197,14 @@ export function ProductWindows() {
   const [osTab, setOsTab] = useState<string>(osWorkspaceTabs[0].id);
   const [browserTab, setBrowserTab] = useState<string>(browserFeatureTabs[0].id);
   const [wavepayTab, setWavepayTab] = useState<string>(wavepayTabs[0].id);
-  const [konektedTab, setKonektedTab] = useState<string>(konektedTabs[0].id);
+  const [batikaTab, setBatikaTab] = useState<string>(batikaTabs[0].id);
   const [pulseTab, setPulseTab] = useState<string>(pulseTabs[0].id);
   const [marketplaceTab, setMarketplaceTab] = useState<string>(marketplaceTabs[0].id);
 
   const activeOs = osWorkspaceTabs.find((w) => w.id === osTab) ?? osWorkspaceTabs[0];
   const activeBrowser = browserFeatureTabs.find((b) => b.id === browserTab) ?? browserFeatureTabs[0];
   const activeWavepay = wavepayTabs.find((w) => w.id === wavepayTab) ?? wavepayTabs[0];
-  const activeKonekted = konektedTabs.find((k) => k.id === konektedTab) ?? konektedTabs[0];
+  const activeBatika = batikaTabs.find((k) => k.id === batikaTab) ?? batikaTabs[0];
   const activePulse = pulseTabs.find((p) => p.id === pulseTab) ?? pulseTabs[0];
   const activeMarketplace = marketplaceTabs.find((m) => m.id === marketplaceTab) ?? marketplaceTabs[0];
 
@@ -344,26 +344,26 @@ export function ProductWindows() {
             </div>
           </article>
 
-          {/* 04: Konekted (Dedicated Split Panel) */}
+          {/* 04: Batika (Dedicated Split Panel) */}
           <article className="showcase-feature glow-card" onMouseMove={handleGlowMove}>
             <div className="showcase-feature-body">
-              <p className="showcase-index">04 · Konekted Super-App &amp; MCP</p>
+              <p className="showcase-index">04 · Batika Super-App &amp; MCP</p>
               <h3>Bid for services, search small businesses, dispatch deliveries</h3>
-              <div className="mini-switcher wrap" role="group" aria-label="Konekted capabilities">
-                {konektedTabs.map((tab) => (
+              <div className="mini-switcher wrap" role="group" aria-label="Batika capabilities">
+                {batikaTabs.map((tab) => (
                   <button
                     key={tab.id}
                     type="button"
-                    className={konektedTab === tab.id ? "active" : undefined}
-                    onClick={() => setKonektedTab(tab.id)}
+                    className={batikaTab === tab.id ? "active" : undefined}
+                    onClick={() => setBatikaTab(tab.id)}
                   >
                     {tab.label}
                   </button>
                 ))}
               </div>
-              <p className="showcase-subcopy">{activeKonekted.summary}</p>
+              <p className="showcase-subcopy">{activeBatika.summary}</p>
               <ul className="showcase-checklist">
-                {activeKonekted.points.map((pt) => (
+                {activeBatika.points.map((pt) => (
                   <li key={pt}>
                     <Check size={15} strokeWidth={2.2} aria-hidden="true" />
                     <span>{pt}</span>
@@ -371,8 +371,8 @@ export function ProductWindows() {
                 ))}
               </ul>
               <div className="showcase-links">
-                <Link className="text-link" to="/konekted">
-                  Explore Konekted
+                <Link className="text-link" to="/batika">
+                  Explore Batika
                 </Link>
               </div>
             </div>
@@ -459,7 +459,8 @@ export function ProductWindows() {
               <p className="showcase-sitesmith-copy">
                 Looking for an upgraded business website without paying blindly upfront? Sitesmith
                 reads your existing facts, builds a private preview first, and launches it on your
-                domain with search and AI-assistant visibility.
+                domain with search and AI-assistant visibility. One unified global price list from
+                $70 once ($50 deposit only after preview approval).
               </p>
               <div className="showcase-links">
                 <Link className="text-link" to="/sitesmith">

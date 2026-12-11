@@ -15,7 +15,7 @@ export function Terms() {
       titleId="terms-title"
       title="Terms of Service"
       tagline={`Last updated ${LAST_UPDATED}`}
-      lead='These terms govern your use of this website and the T3rnel family of products operated by Teratech Solutions (Private) Limited, a company registered in Zimbabwe (together with its products — Konekted, WavePay, Market Pulse, T3rnel Agent OS and related services — the "Services"). By using the Services you agree to these terms. If you do not agree, do not use the Services.'
+      lead='These terms govern your use of this website and the T3rnel family of products operated by Teratech Solutions (Private) Limited, a company registered in Zimbabwe (together with its products — Batika, WavePay, Market Pulse, T3rnel Agent OS and related services — the "Services"). By using the Services you agree to these terms. If you do not agree, do not use the Services.'
       asideTitle="Document Info"
       asideBadge="Legal"
       asideContent={
@@ -47,9 +47,9 @@ export function Terms() {
       </div>
 
       <div className="spec-section">
-        <h3>Marketplace rules (Konekted)</h3>
+        <h3>Marketplace rules (Batika)</h3>
         <p className="chrome-description">
-          Konekted connects people who request services with providers who offer them. The contract for any
+          Batika connects people who request services with providers who offer them. The contract for any
           service is between the requester and the provider; Teratech Solutions provides the platform and payment
           rails but is not a party to the service agreement unless we expressly say otherwise. Providers must
           hold any licences their work requires, and all users must comply with applicable Zimbabwean law.

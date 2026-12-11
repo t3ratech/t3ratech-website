@@ -15,7 +15,7 @@ export function Privacy() {
       titleId="privacy-title"
       title="Privacy Policy"
       tagline={`Last updated ${LAST_UPDATED}`}
-      lead='Teratech Solutions (Private) Limited ("Teratech Solutions", "we", "us") operates this website and the T3rnel family of products, including Konekted, WavePay, Market Pulse, T3rnel Agent OS and related services (together, the "Services"). This policy explains what personal information we collect, why we collect it, and the choices you have.'
+      lead='Teratech Solutions (Private) Limited ("Teratech Solutions", "we", "us") operates this website and the T3rnel family of products, including Batika, WavePay, Market Pulse, T3rnel Agent OS and related services (together, the "Services"). This policy explains what personal information we collect, why we collect it, and the choices you have.'
       asideTitle="Document Info"
       asideBadge="Legal"
       asideContent={
@@ -42,7 +42,7 @@ export function Privacy() {
         <ul className="chrome-feature-list">
           <li>Account details you give us directly, such as your name, email address and phone number when you register.</li>
           <li>Sign-in data from the provider you choose. When you sign in with Google, Facebook or X, we receive the identifier, email address (where the provider shares it) and basic profile fields needed to create and secure your account.</li>
-          <li>Content you submit, such as service requests, listings, messages, reviews and referral invitations on Konekted and related products.</li>
+          <li>Content you submit, such as service requests, listings, messages, reviews and referral invitations on Batika and related products.</li>
           <li>Transaction records processed through WavePay, including amounts, currencies and payment references. We never store full card or mobile-money PIN details.</li>
           <li>Usage data such as pages visited, approximate region, device type and referral sources, collected through privacy-respecting analytics.</li>
         </ul>
