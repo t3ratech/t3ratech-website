@@ -32,7 +32,7 @@ const prismModules = [
     quip: "First-party plugins and connectors verified before a single byte executes.",
   },
   {
-    name: "WavePay",
+    name: "T3rnel WavePay",
     path: "/wavepay",
     color: "#2dd4bf",
     role: "Unified Settlement",
@@ -46,14 +46,14 @@ const prismModules = [
     quip: "Compare service bids, search local businesses, dispatch deliveries & MCP.",
   },
   {
-    name: "Market Pulse",
+    name: "T3rnel Market Pulse",
     path: "/market-pulse",
     color: "#f5a623",
     role: "A–F Evidence Index",
     quip: "Honest agent economy ratings backed by receipts, not hype.",
   },
   {
-    name: "Sitesmith",
+    name: "T3rnel Sitesmith",
     path: "/sitesmith",
     color: "#ec6aa6",
     role: "Preview-First Web",
