@@ -33,6 +33,7 @@ const sentinelQuips: Record<string, string> = {
   marketplace: "Every plugin, skill, and connector verified with SHA-512 before install.",
   wavepay: "EcoCash, Telecash, OneMoney, PayPal, BTC, ETH, SOL, BNB, LTC, DOGE, TRX, USDT & USDC.",
   batika: "Service bids, local directory, deliveries, WhatsApp Cloud API, and MCP.",
+  "power-testing": "Runs your use cases, then shows the evidence and the fix for each finding.",
   "market-pulse": "Graded A–F on observed proof — because hearsay never shipped a payload.",
   sitesmith: "Your website rebuilt privately first; pay only when you want it live.",
   whatsapp: "14 active rooms where Zimbabwe's developers and founders exchange signal.",

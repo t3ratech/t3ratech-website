@@ -15,7 +15,7 @@ export function Terms() {
       titleId="terms-title"
       title="Terms of Service"
       tagline={`Last updated ${LAST_UPDATED}`}
-      lead='These terms govern your use of this website and the T3rnel family of products operated by Teratech Solutions (Private) Limited, a company registered in Zimbabwe (together with its products — Batika, WavePay, Market Pulse, T3rnel Agent OS and related services — the "Services"). By using the Services you agree to these terms. If you do not agree, do not use the Services.'
+      lead='These terms govern your use of this website and the T3rnel family of products operated by Teratech Solutions (Private) Limited, a company registered in Zimbabwe (together with its products — Batika, WavePay, Market Pulse, T3rnel Power Testing, T3rnel Agent OS and related services — the "Services"). By using the Services you agree to these terms. If you do not agree, do not use the Services.'
       asideTitle="Document Info"
       asideBadge="Legal"
       asideContent={

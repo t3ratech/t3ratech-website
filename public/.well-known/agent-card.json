@@ -1,6 +1,6 @@
 {
   "name": "Teratech Solutions",
-  "description": "AI-first software company building the T3rnel stack — Native control for agents. Clarity for humans. Includes T3rnel Agent OS (native control via MCP, code mode, CLI, API), T3rnel Browser, MCP Session Bridge, WavePay (EcoCash, OneMoney, Telecash, InnBucks, O'mari, ZimSwitch, Visa, Mastercard, PayPal, BTC, ETH, SOL, BNB, LTC, DOGE, TRX, USDT, USDC + billing/seats), Batika MCP, Market Pulse, Sitesmith, and T3rnel Marketplace.",
+  "description": "AI-first software company building the T3rnel stack — Native control for agents. Clarity for humans. Includes T3rnel Agent OS (native control via MCP, code mode, CLI, API), T3rnel Browser, MCP Session Bridge, WavePay (EcoCash, OneMoney, Telecash, InnBucks, O'mari, ZimSwitch, Visa, Mastercard, PayPal, BTC, ETH, SOL, BNB, LTC, DOGE, TRX, USDT, USDC + billing/seats), Batika MCP, Market Pulse, T3rnel Power Testing, Sitesmith, and T3rnel Marketplace.",
   "version": "1.0.0",
   "homepage": "https://t3ratech.co.zw/",
   "documentation": "https://t3ratech.co.zw/AGENTS.md",

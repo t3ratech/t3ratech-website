@@ -10,6 +10,7 @@ import { MarketPulse } from "./pages/MarketPulse";
 import { WavePay } from "./pages/WavePay";
 import { Sitesmith } from "./pages/Sitesmith";
 import { Batika } from "./pages/Batika";
+import { PowerTesting } from "./pages/PowerTesting";
 import { AgentOs } from "./pages/AgentOs";
 import { Marketplace } from "./pages/Marketplace";
 import { AgentSkills } from "./pages/AgentSkills";
@@ -34,6 +35,7 @@ export function App() {
           <Route path="wavepay" element={<WavePay />} />
           <Route path="sitesmith" element={<Sitesmith />} />
           <Route path="batika" element={<Batika />} />
+          <Route path="power-testing" element={<PowerTesting />} />
           <Route path="konekted" element={<Navigate to="/batika" replace />} />
           <Route path="agent-os" element={<AgentOs />} />
           <Route path="marketplace" element={<Marketplace />} />

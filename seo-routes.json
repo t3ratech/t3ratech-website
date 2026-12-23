@@ -1,8 +1,8 @@
 {
   "/": {
     "title": "Teratech Solutions | AI-First Software Company",
-    "description": "Native control for agents. Clarity for humans. Teratech Solutions builds safe, agent-native systems directed by humans: T3rnel Agent OS, T3rnel Browser, MCP Session Bridge, WavePay, Batika super-app & MCP, Market Pulse, Sitesmith, and T3rnel Marketplace.",
-    "keywords": "Teratech Solutions, T3raTech, AI-first software company, T3rnel Agent OS, T3rnel Browser, MCP Session Bridge, WavePay, Market Pulse, Batika, Sitesmith, T3rnel Marketplace, Code mode"
+    "description": "Native control for agents. Clarity for humans. Teratech Solutions builds safe, agent-native systems directed by humans: T3rnel Agent OS, T3rnel Browser, MCP Session Bridge, WavePay, Batika super-app & MCP, Market Pulse, Power Testing, Sitesmith, and T3rnel Marketplace.",
+    "keywords": "Teratech Solutions, T3raTech, AI-first software company, T3rnel Agent OS, T3rnel Browser, MCP Session Bridge, WavePay, Market Pulse, Batika, T3rnel Power Testing, Sitesmith, T3rnel Marketplace, Code mode"
   },
   "/extensions": {
     "title": "T3rnel Browser Extension | Signed-In AI Control & Screenshots",
@@ -53,6 +53,11 @@
     "title": "Batika | Service Bidding, Directory, Deliveries & MCP — Teratech Solutions",
     "description": "Batika connects customers, providers, and AI agents: bid for services, search small business directories, arrange deliveries, and browse jobs, property, and vehicles across web, Flutter apps, WhatsApp Cloud API, and MCP.",
     "keywords": "Batika, service bidding, business directory, deliveries, MCP marketplace, jobs, classifieds, Teratech Solutions"
+  },
+  "/power-testing": {
+    "title": "T3rnel Power Testing | AI-Driven App Testing",
+    "description": "An AI-driven testing system for your app's UI. It runs your use cases and checks security, UX, accessibility, performance and SEO, with evidence and a recommended fix for every finding.",
+    "keywords": "AI testing, automated UI testing, accessibility testing, website security checks, app QA, T3rnel Power Testing"
   },
   "/privacy": {
     "title": "Privacy Policy | Teratech Solutions",

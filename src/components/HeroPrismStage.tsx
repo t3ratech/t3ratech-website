@@ -53,6 +53,13 @@ const prismModules = [
     quip: "Honest agent economy ratings backed by receipts, not hype.",
   },
   {
+    name: "T3rnel Power Testing",
+    path: "/power-testing",
+    color: "#a78bfa",
+    role: "AI-Driven App Testing",
+    quip: "Runs your use cases, then hands you evidence and a fix for every finding.",
+  },
+  {
     name: "T3rnel Sitesmith",
     path: "/sitesmith",
     color: "#ec6aa6",

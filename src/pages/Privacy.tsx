@@ -15,7 +15,7 @@ export function Privacy() {
       titleId="privacy-title"
       title="Privacy Policy"
       tagline={`Last updated ${LAST_UPDATED}`}
-      lead='Teratech Solutions (Private) Limited ("Teratech Solutions", "we", "us") operates this website and the T3rnel family of products, including Batika, WavePay, Market Pulse, T3rnel Agent OS and related services (together, the "Services"). This policy explains what personal information we collect, why we collect it, and the choices you have.'
+      lead='Teratech Solutions (Private) Limited ("Teratech Solutions", "we", "us") operates this website and the T3rnel family of products, including Batika, WavePay, Market Pulse, T3rnel Power Testing, T3rnel Agent OS and related services (together, the "Services"). This policy explains what personal information we collect, why we collect it, and the choices you have.'
       asideTitle="Document Info"
       asideBadge="Legal"
       asideContent={

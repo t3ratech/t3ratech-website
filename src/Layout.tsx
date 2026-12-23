@@ -4,6 +4,7 @@ import {
   Bot,
   Boxes,
   ChevronDown,
+  ClipboardCheck,
   Cpu,
   Facebook,
   FileText,
@@ -39,6 +40,7 @@ const productIcons: Record<string, LucideIcon> = {
   "/wavepay": Waves,
   "/sitesmith": Globe2,
   "/batika": Store,
+  "/power-testing": ClipboardCheck,
   "/agent-os": Cpu,
   "/marketplace": Boxes,
 };
@@ -372,6 +374,7 @@ export function Layout() {
               <Link to="/wavepay">WavePay</Link>
               <Link to="/sitesmith">Sitesmith</Link>
               <Link to="/batika">Batika</Link>
+              <Link to="/power-testing">Power Testing</Link>
             </div>
 
             <div className="footer-col">

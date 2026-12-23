@@ -49,6 +49,7 @@ export const NODE_COLORS = {
   marketPulse: "#f5a623",
   sitesmith: "#ec6aa6",
   batika: "#7bd88f",
+  powerTesting: "#a78bfa",
   agentOs: "#f97316",
   marketplace: "#38bdf8",
 } as const;
@@ -243,6 +244,24 @@ const primaryNodes: ConstellationNode[] = [
       links: [{ label: "Public site", url: "https://batika.t3ratech.co.zw" }],
     },
     connections: ["service-bidding", "zimbabwe-marketplace", "whatsapp-ordering", "local-listings", "wavepay", "mcp-bridge"],
+  },
+  {
+    id: "power-testing",
+    label: "Power Testing",
+    x: 34,
+    y: 56,
+    kind: "product",
+    color: NODE_COLORS.powerTesting,
+    hasPopup: true,
+    popup: {
+      title: "T3rnel Power Testing",
+      tagline: "AI-driven testing for your app's UI.",
+      description:
+        "It runs your use cases and checks security, UX, accessibility, performance and SEO. Every finding comes with evidence and a recommended fix.",
+      link: { label: "Product page", url: "/power-testing" },
+      links: [{ label: "Public site", url: "https://power-testing.t3ratech.co.zw" }],
+    },
+    connections: ["ui-automation", "integration-testing", "web-development", "evidence-backed", "t3rnel-browser"],
   },
   {
     id: "agent-os",

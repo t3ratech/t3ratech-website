@@ -1,5 +1,5 @@
 import React from "react";
-import { Bot, Boxes, BrainCircuit, Cpu, Facebook, Github, Globe2, Linkedin, MessageSquareText, Monitor, Moon, Palette, Radar, ShoppingBag, Store, Sun, TrendingUp, Twitter, UsersRound, Waves } from "lucide-react";
+import { Bot, Boxes, BrainCircuit, ClipboardCheck, Cpu, Facebook, Github, Globe2, Linkedin, MessageSquareText, Monitor, Moon, Palette, Radar, ShoppingBag, Store, Sun, TrendingUp, Twitter, UsersRound, Waves } from "lucide-react";
 import gumroadProductsJson from "./data/gumroadProducts.json";
 import nftsJson from "./data/nfts.json";
 
@@ -438,6 +438,7 @@ export const navItems: NavItem[] = [
   { path: "/wavepay", label: "WavePay", group: "Products" },
   { path: "/sitesmith", label: "Sitesmith", group: "Products" },
   { path: "/batika", label: "Batika", group: "Products" },
+  { path: "/power-testing", label: "Power Testing", group: "Products" },
   { path: "/agent-os", label: "Agent OS", group: "Products" },
   { path: "/marketplace", label: "Marketplace", group: "Products" },
   { path: "/skills", label: "Agent Skills" },
@@ -464,6 +465,7 @@ export const exploreLinks: PageLink[] = [
   { path: "/wavepay", label: "WavePay", description: "EcoCash, OneMoney, Telecash, InnBucks, O'mari, ZimSwitch, PayPal, BTC, ETH, SOL, BNB, LTC, DOGE, TRX, USDT, USDC & billing.", icon: Waves },
   { path: "/sitesmith", label: "Sitesmith", description: "Websites built privately before you pay, with visibility launch.", icon: Globe2 },
   { path: "/batika", label: "Batika", description: "Super-app for service bidding, small business directory, deliveries, jobs & MCP.", icon: Store },
+  { path: "/power-testing", label: "T3rnel Power Testing", description: "AI-driven app testing: security, UX, accessibility, performance and SEO, with evidence and a fix for each finding.", icon: ClipboardCheck },
   { path: "/agent-os", label: "T3rnel Agent OS", description: "The agent-first operating system: an environment where agents control every system natively.", icon: Cpu },
   { path: "/marketplace", label: "T3rnel Marketplace", description: "Signed plugins, skills and connectors for the Agent OS — SHA-512 verified bundles.", icon: Boxes },
   { path: "/market-pulse", label: "Market Pulse", description: "Evidence-graded A–F yellow pages and MCP directory for the agent economy.", icon: TrendingUp },
