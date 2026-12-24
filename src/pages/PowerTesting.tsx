@@ -38,7 +38,6 @@ export function PowerTesting() {
       asideLinks={[
         { label: "power-testing.t3ratech.co.zw", url: SITE },
         { label: "Customer portal", url: `${SITE}/app` },
-        { label: "Verify a readiness report", url: `${SITE}/verify` },
       ]}
     >
       <div className="spec-section">
