@@ -1,13 +1,13 @@
 import { useEffect, useState } from "react";
 
 /**
- * A product's price, read from WavePay's public `/v2/pricing` — the figure checkout charges.
+ * A product's price, read from WavePay's public price list — the figure checkout charges.
  *
  * This page used to carry "$29.99" and a launch date in its markup, which went stale the
  * day the gateway's price changed. Until the gateway answers (or if it cannot be reached)
- * the hook returns null and the page says "one-time" with no figure.
+ * the hook returns null and the page says "Monthly plan" with no figure.
  */
-export const WAVEPAY_ORIGIN = "https://t3rnel-wavepay-production.t3ratech.workers.dev";
+export const WAVEPAY_ORIGIN = "https://t3rnel-wavepay-v3.t3ratech.workers.dev";
 
 export interface PlanPricing {
   price: string;

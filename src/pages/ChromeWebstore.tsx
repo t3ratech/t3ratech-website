@@ -11,7 +11,7 @@ export function ChromeWebstore() {
     document.title = "Install | T3rnel Browser";
   }, []);
 
-  const pricing = usePricing("t3rnel-browser", "pro");
+  const pricing = usePricing("t3rnel-browser", "basic");
 
   return (
     <ProductSpecLayout
@@ -22,7 +22,7 @@ export function ChromeWebstore() {
       lead={chromeProduct.description}
       primaryAction={{ label: "Install from product site", url: chromeProduct.url }}
       asideTitle="Extension & Licensing"
-      asideBadge="v1.4.0 · 97 Tools"
+      asideBadge="107 tools"
       asideContent={
         <div className="spec-rail-stats">
           <div className="spec-stat-row">
@@ -30,8 +30,8 @@ export function ChromeWebstore() {
             <strong>Unlimited AI control</strong>
           </div>
           <div className="spec-stat-row">
-            <span>Pro Licence</span>
-            <strong>{pricing ? `${pricing.price} once` : "One-time"}</strong>
+            <span>Pro</span>
+            <strong>{pricing ? `${pricing.price} a month` : "Monthly plan"}</strong>
           </div>
           <div className="spec-stat-row">
             <span>Seats</span>
@@ -47,7 +47,7 @@ export function ChromeWebstore() {
           <div className="spec-rail-actions">
             <a
               className="button secondary"
-              href="https://t3ratech.github.io/t3rnel-browser-plugin/manual.html"
+              href="https://browser.t3ratech.co.zw/manual.html"
               target="_blank"
               rel="noreferrer"
             >
@@ -64,7 +64,7 @@ export function ChromeWebstore() {
       }
       asideLinks={[
         { label: "Product Site", url: chromeProduct.url },
-        { label: "Manual", url: "https://t3ratech.github.io/t3rnel-browser-plugin/manual.html" },
+        { label: "Manual", url: "https://browser.t3ratech.co.zw/manual.html" },
         { label: "MCP Bridge (npm)", url: mcpProduct.url },
         { label: "Support via PayPal", url: "https://paypal.me/tkaviya" },
       ]}
@@ -112,7 +112,7 @@ export function ChromeWebstore() {
       </div>
 
       <div className="spec-section">
-        <h3>New in 1.4.0</h3>
+        <h3>Good to know</h3>
         <ul className="chrome-feature-list">
           <li>
             <Check size={17} strokeWidth={2.2} />
@@ -127,7 +127,7 @@ export function ChromeWebstore() {
           </li>
           <li>
             <Check size={17} strokeWidth={2.2} />
-            <strong>Several browsers at once</strong> — with Chrome and Brave both carrying the extension, bridge 1.4.1
+            <strong>Several browsers at once</strong> — with Chrome and Brave both carrying the extension, the bridge
             keeps using the browser that can actually see tabs instead of whichever connected first.
           </li>
         </ul>
@@ -183,8 +183,8 @@ export function ChromeWebstore() {
           </div>
           <div className="chrome-pricing-tier chrome-pricing-pro">
             <h4>Pro</h4>
-            <p className="chrome-price">{pricing ? `${pricing.price} once` : "One-time"}</p>
-            <p className="chrome-description">Up to five signed-in browsers. Licensed forever, no subscription. No monthly limit, and the Pro tools.</p>
+            <p className="chrome-price">{pricing ? `${pricing.price} a month` : "Monthly plan"}</p>
+            <p className="chrome-description">No monthly limit, and every Pro tool, on up to five signed-in browsers. Our price list calls this plan Basic. One plan, three products: it also unlocks Basic in T3rnel Power Testing and T3rnel Connectors when you sign in with the same account.</p>
           </div>
         </div>
         <p className="chrome-description">
@@ -202,7 +202,7 @@ export function ChromeWebstore() {
           The extension never sends your browsing data. Its own tools need an account, and it sends anonymous
           usage events — which tool or button, where, and how it ended — to Teratech Solutions&apos; own service and Google
           Analytics 4, never page content, URLs, arguments, typed values or your email. There is no error
-          reporting. Everything it saves is stored locally in your browser. Payment goes through PayNow — Visa, Mastercard, ZimSwitch, EcoCash, OneMoney, Telecash, InnBucks and O’mari — handled by T3rnel WavePay, our own gateway; we never see payment details.
+          reporting. Everything it saves is stored locally in your browser. Payment goes through PayPal or PayNow, arranged by T3rnel WavePay, our own gateway; we never see payment details.
         </p>
       </div>
     </ProductSpecLayout>

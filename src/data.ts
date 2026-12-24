@@ -309,10 +309,10 @@ export type ChromeProduct = {
 
 export const chromeProduct: ChromeProduct = {
   name: "T3rnel Browser",
-  tagline: "Connect your logged-in browser for AI control, CSS inspection, and full-page screenshots",
+  tagline: "Let your AI use the browser you're signed in to. Plus a CSS inspector, full page screenshots, Markdown viewer and test recorder.",
   description:
-    "Your AI works inside the browser you are already signed into — no cloud cookies, no broken sessions. Scan CSS on hover, take full-page screenshots including scrolling WhatsApp Web threads, fill forms in one click, inspect React trees, record and export Playwright/Cypress test scripts, and connect over the MCP Session Bridge across Chrome, Brave, Edge, Opera, and Firefox.",
-  url: "https://t3ratech.github.io/t3rnel-browser-plugin/",
+    "Is your AI agent stuck at a login page you got past this morning? T3rnel Browser lets it work in your own tabs, on the sites you're already signed in to. You don't hand over a password, and browser control is free with no account. Without an AI, it's a CSS inspector, a full page screenshot tool, a Markdown viewer and a test recorder.",
+  url: "https://browser.t3ratech.co.zw/",
   icon: Monitor,
 };
 

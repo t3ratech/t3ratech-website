@@ -37,7 +37,7 @@ export function Mcp() {
       }
       primaryAction={{ label: "View on npm", url: mcpProduct.url }}
       asideTitle="Bridge Spec"
-      asideBadge="v1.4.1 · 95 Tools"
+      asideBadge="100 tools listed"
       asideContent={
         <div className="spec-rail-stats">
           <div className="spec-stat-row">
@@ -46,7 +46,7 @@ export function Mcp() {
           </div>
           <div className="spec-stat-row">
             <span>Standalone CDP</span>
-            <strong>14 tools included</strong>
+            <strong>27 tools included</strong>
           </div>
           <div className="spec-stat-row">
             <span>Skill</span>
@@ -93,9 +93,9 @@ export function Mcp() {
       <div className="spec-section">
         <h3>Tools included</h3>
         <p className="chrome-description">
-          The listing exposes 95 tools: 94 of the extension&apos;s 97 browser tools — three licence-maintenance tools
-          stay panel-only — plus <code className="mcp-install-cmd">session_install</code>, the bridge&apos;s own setup
-          tool. 14 of them also run in standalone mode, before the extension is installed.
+          The extension brings 107 browser tools and the bridge adds two of its own, setup help and a page reader. Some
+          AI apps accept no more than 100 tools, so the bridge lists the 100 most useful; the rest still run when called
+          by name. 27 tools work without the extension, in a separate browser the bridge opens.
         </p>
         <ul className="chrome-feature-list">
           <li><Check size={16} strokeWidth={2.2} /> session_health — extension health and available browser APIs</li>
