@@ -1,7 +1,7 @@
 import { useEffect } from "react";
 import { ProductSpecLayout } from "../components/ProductSpecLayout";
 
-const LAST_UPDATED = "29 November 2026";
+const LAST_UPDATED = "26 December 2026";
 const CONTACT = "mailto:support@t3ratech.co.zw";
 
 export function Privacy() {
@@ -15,7 +15,7 @@ export function Privacy() {
       titleId="privacy-title"
       title="Privacy Policy"
       tagline={`Last updated ${LAST_UPDATED}`}
-      lead='Teratech Solutions (Private) Limited ("Teratech Solutions", "we", "us") operates this website and the T3rnel family of products, including Batika, WavePay, Market Pulse, T3rnel Power Testing, T3rnel Agent OS and related services (together, the "Services"). This policy explains what personal information we collect, why we collect it, and the choices you have.'
+      lead='Teratech Solutions (Private) Limited ("Teratech Solutions", "we", "us") operates this website and the T3rnel family of products, including Batika, WavePay, Market Pulse, T3rnel Browser, T3rnel Power Testing, T3rnel Connectors, T3rnel Agent OS and related services (together, the "Services"). This policy explains what personal information we collect, why we collect it, and the choices you have.'
       asideTitle="Document Info"
       asideBadge="Legal"
       asideContent={
@@ -53,7 +53,7 @@ export function Privacy() {
         <ul className="chrome-feature-list">
           <li>To create, authenticate and protect your account, including recognising you across our products through T3rnel sign-in.</li>
           <li>To provide the Services you request, such as matching service requests with providers, processing payments and delivering notifications.</li>
-          <li>To send service messages you asked for, such receipts, bid updates and account security alerts.</li>
+          <li>To send service messages you asked for, such as receipts, bid updates and account security alerts.</li>
           <li>To measure and improve the Services, prevent fraud and abuse, and comply with legal obligations.</li>
         </ul>
       </div>
@@ -86,6 +86,17 @@ export function Privacy() {
       </div>
 
       <div className="spec-section">
+        <h3>T3rnel Power Testing</h3>
+        <ul className="chrome-feature-list">
+          <li>The testing program runs on your own computer. What it sees on the systems you test, and the passwords you give it, stay there unless you turn on synchronisation or send results to another service yourself.</li>
+          <li>It sends page content and test data to the AI model you choose. Your agreement with that provider covers what it does with them.</li>
+          <li>When you turn on synchronisation, your data is encrypted on your computer before it is sent. We store it but cannot read it, and we cannot recover it if you lose your key.</li>
+          <li>Our servers hold your account, organisation, members, project names, access tokens in a form that cannot be read back, and a security log of sign-ins and changes.</li>
+          <li>If you close an organisation, we delete it and everything stored for it within 30 days. When a paid plan ends, projects are archived after three months and deleted ten years after the plan ended. You can ask us to delete them sooner.</li>
+        </ul>
+      </div>
+
+      <div className="spec-section">
         <h3>Cookies and analytics</h3>
         <p className="chrome-description">
           We use cookies and similar technologies to keep you signed in, remember preferences and understand
@@ -110,7 +121,8 @@ export function Privacy() {
           object to or restrict certain processing. Contact us at{" "}
           <a className="text-link" href={CONTACT}>support@t3ratech.co.zw</a> and we will respond within a
           reasonable time. You can also delete your account from the account settings of the relevant
-          product where that option is available.
+          product where that option is available. If our answer does not satisfy you, you can complain to the
+          data protection authority where you live. In Zimbabwe that is POTRAZ.
         </p>
       </div>
 
