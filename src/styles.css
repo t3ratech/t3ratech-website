@@ -3440,7 +3440,13 @@ h3 {
   }
 }
 
-/* The brand colours are made for dark cards: on white ones they are darkened until they can be read. */
+/* Brand colours as text: lightened a little on the dark card, darkened much more on the white one. */
+.constellation-card-tagline,
+.constellation-card .popup-link,
+.constellation-card .popup-store {
+  color: color-mix(in srgb, var(--popup-color, #19a866) 70%, var(--ink));
+}
+
 :root[data-theme="light"] .constellation-card-tagline,
 :root[data-theme="light"] .constellation-card .popup-link,
 :root[data-theme="light"] .constellation-card .popup-store {

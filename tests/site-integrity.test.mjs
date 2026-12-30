@@ -295,3 +295,26 @@ describe("text on the light product cards", () => {
     }
   });
 });
+
+// The same colours on the dark card: three of them were under 4.5 to 1.
+describe("text on the dark product cards", () => {
+  const css = readFileSync(path.join(srcDir, "styles.css"), "utf8");
+  const rgb = (hex) => [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16));
+  const luminance = (c) =>
+    c.map((v) => v / 255).map((v) => (v <= 0.03928 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4))
+      .reduce((sum, v, i) => sum + v * [0.2126, 0.7152, 0.0722][i], 0);
+
+  test("every brand colour reads at 4.5 to 1 or better on the dark card", () => {
+    const rule = /\n\.constellation-card-tagline,\n\.constellation-card \.popup-link,\n\.constellation-card \.popup-store \{\s*color: color-mix\(in srgb, var\(--popup-color, #19a866\) (\d+)%, var\(--ink\)\)/.exec(css);
+    assert.ok(rule, "the dark cards must lighten the brand colour");
+    const share = Number(rule[1]) / 100;
+    const ink = rgb(/--ink: (#f[0-9a-f]{5})/.exec(css)[1]);
+    const card = rgb("#101613");
+    const colours = new Set(readFileSync(path.join(srcDir, "constellationData.ts"), "utf8").match(/#[0-9a-fA-F]{6}/g));
+    for (const colour of colours) {
+      const mixed = rgb(colour).map((v, i) => v * share + ink[i] * (1 - share));
+      const ratio = (luminance(mixed) + 0.05) / (luminance(card) + 0.05);
+      assert.ok(ratio >= 4.5, `${colour} reads at ${ratio.toFixed(2)} to 1`);
+    }
+  });
+});
