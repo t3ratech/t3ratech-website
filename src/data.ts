@@ -311,7 +311,7 @@ export const chromeProduct: ChromeProduct = {
   name: "T3rnel Browser",
   tagline: "Let your AI use the browser you're signed in to. Plus a CSS inspector, full page screenshots, Markdown viewer and test recorder.",
   description:
-    "Is your AI agent stuck at a login page you got past this morning? T3rnel Browser lets it work in your own tabs, on the sites you're already signed in to. You don't hand over a password, and browser control is free with no account. Without an AI, it's a CSS inspector, a full page screenshot tool, a Markdown viewer and a test recorder.",
+    "Is your AI agent stuck at a login page you got past this morning? T3rnel Browser lets it work in your own tabs, on the sites you're already signed in to. You don't hand over a password, and browser control is free with no account. Without an AI, it's a CSS inspector, a full page screenshot tool that also captures a whole WhatsApp chat, a Markdown viewer and a test recorder. Your AI can also call the WebMCP tools a page offers, and block or fake requests while testing.",
   url: "https://browser.t3ratech.co.zw/",
   icon: Monitor,
 };
